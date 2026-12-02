@@ -1,0 +1,951 @@
+{
+  "papers": [
+    {
+      "id": "10.1016/j.jprocont.2026.103888",
+      "doi": "10.1016/j.jprocont.2026.103888",
+      "title": "NOx soft sensing and combustion optimization for coal-fired boilers using attention-enhanced graph convolution and hybrid whale optimization",
+      "titleZh": "面向燃煤锅炉的注意力增强图卷积NOₓ软测量与混合鲸鱼算法燃烧优化",
+      "journal": "Journal of Process Control",
+      "publishedDate": "2026-12-01",
+      "dateType": "卷期日期（出版商另列2026-11-06在线）",
+      "authors": [
+        {
+          "name": "Bowei Li"
+        },
+        {
+          "name": "Menghan Li"
+        },
+        {
+          "name": "Yingnan Wang"
+        },
+        {
+          "name": "Xinli Li"
+        }
+      ],
+      "topics": [
+        "锅炉智能燃烧",
+        "能源 AI"
+      ],
+      "method": "MS-GCN + MSH-WOA",
+      "evidence": "abstract",
+      "summary": "针对变工况燃煤锅炉NOₓ测量滞后与多变量强耦合问题，作者先用多头自注意力增强图卷积网络建立软测量模型，再以多阶段混合鲸鱼算法搜索低排放运行参数。",
+      "findings": [
+        "660 MW超超临界机组历史数据实验中，MS-GCN报告RMSE 4.448、MAPE 0.90%、R² 0.977。",
+        "优化部分在100个测试案例中报告平均预测NOₓ降低20.51 mg/m³。",
+        "结果定位为基于历史数据和预测模型的离线优化支持，而非已核实的现场闭环减排。"
+      ],
+      "relevance": "可作为‘软测量模型—约束搜索—运行设定值’路线的近期对照，并与强化学习策略在安全边界、分布漂移和在线计算量方面比较。",
+      "limitations": "本轮依据出版商摘要解读，未阅读全文；减排值来自模型预测与离线测试，不能等同于现场连续闭环实绩。",
+      "access": "出版商摘要可读；全文访问状态未核实",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0959152426002714",
+      "verifiedAt": "2026-12-02T08:07:27+08:00"
+    },
+    {
+      "id": "10.1080/23307706.2026.2751980",
+      "doi": "10.1080/23307706.2026.2751980",
+      "title": "Design of a resistance heating furnace temperature control system based on ISSA-Fuzzy-PID",
+      "titleZh": "基于ISSA-Fuzzy-PID的电阻加热炉温度控制系统设计",
+      "journal": "Journal of Control and Decision",
+      "publishedDate": "2026-11-26",
+      "dateType": "在线发表",
+      "authors": [
+        {
+          "name": "JiaMin Dong"
+        },
+        {
+          "name": "EnDian Xue"
+        },
+        {
+          "name": "HongJie Zheng"
+        },
+        {
+          "name": "JinSong Shen"
+        },
+        {
+          "name": "YuMing Dai"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉"
+      ],
+      "method": "电阻加热炉",
+      "evidence": "metadata",
+      "summary": "",
+      "findings": [],
+      "relevance": "标题直接对应工业电阻炉温控；现阶段仅确认题录，待获得摘要后评估具体方法与结果。",
+      "limitations": "不得根据标题推断性能、实验条件或改进幅度。该条不是顶刊评级。 解读依据：未获得摘要，不生成内容摘要；验证层级：仅题录已核验。",
+      "access": "元数据可读；出版商正文返回403，摘要未获取",
+      "sourceUrl": "https://www.tandfonline.com/doi/full/10.1080/23307706.2026.2751980",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.3389/fmech.2026.2008043",
+      "doi": "10.3389/fmech.2026.2008043",
+      "title": "Multi-scale predictive control of boiler furnace temperature field based on MPC-Seq2seq",
+      "titleZh": "基于MPC-Seq2seq的锅炉炉膛温度场多尺度预测控制",
+      "journal": "Frontiers in Mechanical Engineering",
+      "publishedDate": "2026-11-23",
+      "dateType": "在线发表",
+      "authors": [
+        {
+          "name": "Xiaowei Chen"
+        }
+      ],
+      "topics": [
+        "锅炉智能燃烧"
+      ],
+      "method": "MPC",
+      "evidence": "abstract",
+      "summary": "将轻量时序卷积、Seq2seq、小波包分解和时空双注意力结合，用于炉温多步预测。",
+      "findings": [
+        "将轻量时序卷积、Seq2seq、小波包分解和时空双注意力结合，用于炉温多步预测。",
+        "采用自适应参考点多目标差分进化进行预测控制，同时考虑热效率与排放约束。",
+        "300 MW锅炉案例报告温度预测RMSE为1.53°C、优化耗时41.8 ms；作者报告综合验证中效率和蒸汽温度波动有所改善。"
+      ],
+      "relevance": "可用作锅炉温度场预测与MPC联动的近期对照，重点核查数据划分、预测时域和闭环验证过程。",
+      "limitations": "该条为相关新论文，不代表顶刊认定；论文所报指标不应直接外推到其他炉型。 解读依据：出版商及Crossref摘要；验证层级：300MW锅炉案例；验证细节以全文为准。",
+      "access": "开放获取，全文可读",
+      "sourceUrl": "https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2026.2008043/full",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1080/00102202.2026.2767151",
+      "doi": "10.1080/00102202.2026.2767151",
+      "title": "Effect of Over-Fire Air Distribution Optimization on Blended Coal Combustion and Slagging at the Platen Superheater Bottom and Water Walls in a Down-Fired Boiler",
+      "titleZh": "燃尽风分配优化对W型火焰锅炉混煤燃烧及屏式过热器底部与水冷壁结渣的影响",
+      "journal": "Combustion Science and Technology",
+      "publishedDate": "2026-11-22",
+      "dateType": "在线发表（Crossref）",
+      "authors": [
+        {
+          "name": "Zhe Li"
+        },
+        {
+          "name": "Zhichao Chen"
+        },
+        {
+          "name": "Xiaolan Wu"
+        }
+      ],
+      "topics": [
+        "锅炉智能燃烧"
+      ],
+      "method": "燃尽风",
+      "evidence": "metadata",
+      "summary": "",
+      "findings": [],
+      "relevance": "可作为燃烧配风优化与受热面结渣约束的近期线索；方法和结论尚待摘要或全文确认。",
+      "limitations": "不推断优化收益或验证规模；仅确认文章身份、作者和在线日期。 解读依据：未获得摘要，不生成内容摘要；验证层级：仅题录已核验。",
+      "access": "Crossref题录可读；摘要及全文未获取",
+      "sourceUrl": "https://www.tandfonline.com/doi/full/10.1080/00102202.2026.2767151",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1016/j.applthermaleng.2026.133595",
+      "doi": "10.1016/j.applthermaleng.2026.133595",
+      "title": "Data-driven and intelligent optimisation of coal-fired utility boilers under flexible low-load operation: a review",
+      "titleZh": "灵活低负荷运行下燃煤电站锅炉的数据驱动与智能优化：综述",
+      "journal": "Applied Thermal Engineering",
+      "publishedDate": "2026-11",
+      "dateType": "卷期月份",
+      "authors": [
+        {
+          "name": "Qi Wang"
+        },
+        {
+          "name": "Richeng Cong"
+        },
+        {
+          "name": "Bo Wang"
+        },
+        {
+          "name": "Xing Zhang"
+        },
+        {
+          "name": "Shaozong Xu"
+        },
+        {
+          "name": "Jiahui Yu"
+        }
+      ],
+      "topics": [
+        "锅炉智能燃烧",
+        "能源 AI"
+      ],
+      "method": "综述",
+      "evidence": "abstract",
+      "summary": "综述围绕煤电锅炉低负荷与快速变负荷工况，梳理燃烧、排放、设备安全和智能优化之间的耦合，并强调稳态回归、瞬态预测、系统集成与现场自动反馈不是同一验证层级。",
+      "findings": [
+        "低负荷稳态点的公开证据通常多于真实爬坡响应证据。",
+        "局部热安全需要空间分辨分析，不能仅靠低阶负荷跟踪指标判断。",
+        "模型预测收益不能独立证明电厂实际收益；物理部署也不自动等于重复闭环反馈。"
+      ],
+      "relevance": "很适合作为煤锅炉强化学习/数字孪生课题的评价框架：把模型精度、瞬态外推、安全约束、现场权限和闭环验证分别列出，避免把仿真改进写成工程实绩。",
+      "limitations": "综述本身不提供新控制器的独立现场验证；本轮依据出版商摘要和要点，未阅读全文核对全部纳入文献范围。",
+      "access": "出版商摘要可读；全文访问状态未核实",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S1359431126039049",
+      "verifiedAt": "2026-12-02T08:07:27+08:00"
+    },
+    {
+      "id": "10.1016/j.tsep.2026.104949",
+      "doi": "10.1016/j.tsep.2026.104949",
+      "title": "Effects of enclosure compactness and strip coverage on moving-strip heating in an electric radiant furnace",
+      "titleZh": "炉体紧凑度与带材覆盖度对电辐射炉移动带材加热的影响",
+      "journal": "Thermal Science and Engineering Progress",
+      "publishedDate": "2026-11",
+      "dateType": "卷期月份",
+      "authors": [
+        {
+          "name": "Jinheon Choi"
+        },
+        {
+          "name": "Hookyung Lee"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉"
+      ],
+      "method": "实验验证的三维瞬态传热模型",
+      "evidence": "abstract",
+      "summary": "研究面向连续退火炉电气化，建立实验验证的三维瞬态模型，分离加热器间距、炉体紧凑度、带材宽度与开口区域对带材升温和局部辐射反馈的影响。",
+      "findings": [
+        "模型在3–10 m/min线速度范围内复现实验升温过程，报告总体MAE 12.3°C、RMSE 15.8°C。",
+        "固定炉容积和电输入时，缩短加热器—带材距离主要重分布局部温场；压缩炉体空间则显著提高体积平均温度和出口带温。",
+        "带材宽度增加会提高移动热负荷并降低最终带温；入口、加热室与出口开口均对总升温有贡献。"
+      ],
+      "relevance": "对热处理炉温度均匀性研究的启发是：除控制器参数外，应把炉体紧凑度、装料覆盖率、开口辐射延伸区和移动负荷共同纳入温场设计变量。",
+      "limitations": "本轮依据出版商摘要，未阅读全文；对象为实验尺度电辐射连续带材炉，定量结果不能直接外推到燃气炉或不同装料形式。",
+      "access": "开放获取标记；本轮读取摘要",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2451904926004750",
+      "verifiedAt": "2026-12-02T08:07:27+08:00"
+    },
+    {
+      "id": "10.1016/j.jclepro.2026.148923",
+      "doi": "10.1016/j.jclepro.2026.148923",
+      "title": "Digital-twin driven thermo-mechanical coupled modeling for temperature-prediction in reheating furnaces",
+      "titleZh": "数字孪生驱动的加热炉温度预测与热力耦合建模",
+      "journal": "Journal of Cleaner Production",
+      "publishedDate": "2026-08-02",
+      "dateType": "出版商所列日期",
+      "authors": [
+        {
+          "name": "Feng Xiang",
+          "orcid": "https://orcid.org/0000-0002-2624-9715"
+        },
+        {
+          "name": "Lichang Liu"
+        },
+        {
+          "name": "Yongping Zhang"
+        },
+        {
+          "name": "Jun Zhang"
+        },
+        {
+          "name": "Fei Tao"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉",
+        "能源 AI"
+      ],
+      "method": "G-PINN",
+      "evidence": "abstract",
+      "summary": "将几何、温度和应力代理模型与面向炉体的G-PINN组合，用于2250步进梁式加热炉炉顶分析。",
+      "findings": [
+        "将几何、温度和应力代理模型与面向炉体的G-PINN组合，用于2250步进梁式加热炉炉顶分析。",
+        "在准稳态验证范围内，框架平均温度MAE为2.75°C，端到端推理约8.2 ms。",
+        "文中热损失改善为敏感性分析得到的潜力估计；瞬态热惯性不在本次验证范围。"
+      ],
+      "relevance": "可参考物理约束、复杂边界和快速温度场重建方案，服务工业炉状态监测与安全评估。",
+      "limitations": "不能将准稳态精度或热损失潜力直接等同于全工况闭环节能实绩。 解读依据：出版商摘要；验证层级：炉顶准稳态验证。",
+      "access": "摘要及部分章节可读",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0959652626014642",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1007/s10845-026-02933-0",
+      "doi": "10.1007/s10845-026-02933-0",
+      "title": "Optimization of the energy consumption of an induction furnace for steel billets using a reinforcement learning framework applied to a finite element digital twin",
+      "titleZh": "结合有限元数字孪生与强化学习的钢坯感应炉能耗优化",
+      "journal": "Journal of Intelligent Manufacturing",
+      "publishedDate": "2026-07-22",
+      "dateType": "在线发表 / 正式版本",
+      "authors": [
+        {
+          "name": "Sergio Bolívar"
+        },
+        {
+          "name": "Lara Lloret"
+        },
+        {
+          "name": "José A. Sáinz-Aja"
+        },
+        {
+          "name": "Diego Ferreño"
+        },
+        {
+          "name": "Carmela Oria",
+          "orcid": "https://orcid.org/0000-0003-1014-4414"
+        },
+        {
+          "name": "Estela Ruiz"
+        },
+        {
+          "name": "Miriam Cobo"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉",
+        "能源 AI"
+      ],
+      "method": "强化学习",
+      "evidence": "abstract",
+      "summary": "用真实产线数据校准有限元数字孪生，再训练快速深度学习代理模型。",
+      "findings": [
+        "用真实产线数据校准有限元数字孪生，再训练快速深度学习代理模型。",
+        "DQL在操作约束和出口温度相似性要求下搜索节能加热策略。",
+        "代表样本中代理模型预测节能24%和27%；作者明确仍需有限元复核及产线验证。"
+      ],
+      "relevance": "适合研究机理模型、快速代理与策略学习如何串联，也可借鉴结果验证层级的设计。",
+      "limitations": "24%/27%不是已实测产线节能率。 解读依据：出版商摘要；验证层级：实际数据校准与代理环境优化。",
+      "access": "开放获取，全文可读",
+      "sourceUrl": "https://link.springer.com/article/10.1007/s10845-026-02933-0",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1016/j.energy.2026.141140",
+      "doi": "10.1016/j.energy.2026.141140",
+      "title": "Boiler combustion optimization via offline reinforcement learning with an ensemble high-dimensional environment",
+      "titleZh": "集成高维环境下的离线强化学习锅炉燃烧优化",
+      "journal": "Energy",
+      "publishedDate": "2026-07-15",
+      "dateType": "卷期日期",
+      "authors": [
+        {
+          "name": "Kui Chen",
+          "orcid": "https://orcid.org/0009-0000-3972-7563"
+        },
+        {
+          "name": "Yunhua Gan",
+          "orcid": "https://orcid.org/0000-0001-7805-6010"
+        },
+        {
+          "name": "Dongsheng Chen"
+        },
+        {
+          "name": "Xuanhao Zhao"
+        },
+        {
+          "name": "Jinming Zhang",
+          "orcid": "https://orcid.org/0000-0001-7400-4643"
+        },
+        {
+          "name": "Shuaipu Yang"
+        }
+      ],
+      "topics": [
+        "锅炉智能燃烧",
+        "能源 AI"
+      ],
+      "method": "离线强化学习",
+      "evidence": "abstract",
+      "summary": "构建高维动态数字孪生，使用集成建模与梯度归一化缓解多任务预测中的梯度不平衡。",
+      "findings": [
+        "构建高维动态数字孪生，使用集成建模与梯度归一化缓解多任务预测中的梯度不平衡。",
+        "BPPO策略完全使用历史数据离线学习，研究对象为工业生物质循环流化床锅炉。",
+        "多步仿真中报告热效率提升0.40%、NOx减少13.50 mg/m³；属于仿真评估结果。"
+      ],
+      "relevance": "可参考离线策略学习、模型误差与分布偏移处理，用于不允许在线试错的锅炉优化。",
+      "limitations": "尚不能据摘要认定已完成现场闭环部署。 解读依据：出版商索引摘要；验证层级：工业历史数据与仿真。",
+      "access": "摘要可读，全文开放状态未核实",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0360544226012454",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1016/j.fuel.2025.137980",
+      "doi": "10.1016/j.fuel.2025.137980",
+      "title": "Multi-objective optimization of boiler NOx emissions and platen superheater overheating based on ensemble learning and deep reinforcement learning",
+      "titleZh": "集成学习与深度强化学习协同优化锅炉NOx与屏式过热器超温",
+      "journal": "Fuel",
+      "publishedDate": "2026-05-01",
+      "dateType": "卷期日期",
+      "authors": [
+        {
+          "name": "Yuchen Fan",
+          "orcid": "https://orcid.org/0009-0007-1800-3559"
+        },
+        {
+          "name": "Xiao Liu"
+        },
+        {
+          "name": "Yongqing Zhou"
+        },
+        {
+          "name": "Chang Wei"
+        },
+        {
+          "name": "Xin Liu"
+        },
+        {
+          "name": "Chi Li"
+        },
+        {
+          "name": "Xinying Li"
+        },
+        {
+          "name": "Heyang Wang",
+          "orcid": "https://orcid.org/0000-0002-4343-9043"
+        }
+      ],
+      "topics": [
+        "锅炉智能燃烧",
+        "能源 AI"
+      ],
+      "method": "TD3",
+      "evidence": "abstract",
+      "summary": "针对深度空气分级造成的火焰上移与屏式过热器超温，构建排放和管温联合优化模型。",
+      "findings": [
+        "针对深度空气分级造成的火焰上移与屏式过热器超温，构建排放和管温联合优化模型。",
+        "集成多个预测模型，并以TD3搜索不同负荷下的运行参数。",
+        "600 MW锅炉案例报告NOx平均降低44.3 mg/Nm³、管温达标率平均提高14.2%，同时保持效率。"
+      ],
+      "relevance": "把安全边界纳入燃烧优化目标，适合作为多目标奖励函数与约束设计的对照。",
+      "limitations": "摘要不足以确认全部改进来自连续现场闭环测试。 解读依据：出版商摘要；验证层级：600MW锅炉数据案例。",
+      "access": "摘要及部分章节可读",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0016236125037068",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1016/j.eswa.2025.129079",
+      "doi": "10.1016/j.eswa.2025.129079",
+      "title": "Digital twin-empowered power consumption prediction for energy-intensive aluminum annealing furnaces",
+      "titleZh": "数字孪生驱动的高耗能铝退火炉电耗预测",
+      "journal": "Expert Systems with Applications",
+      "publishedDate": "2026-01-15",
+      "dateType": "卷期日期",
+      "authors": [
+        {
+          "name": "Hui Xiao",
+          "orcid": "https://orcid.org/0000-0003-2202-0208"
+        },
+        {
+          "name": "Bo Wang"
+        },
+        {
+          "name": "Hong Zhou"
+        },
+        {
+          "name": "Wenshan Hu"
+        },
+        {
+          "name": "Guo-Ping. Liu",
+          "orcid": "https://orcid.org/0000-0002-0699-2296"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉",
+        "能源 AI"
+      ],
+      "method": "CNN-BiLSTM-Attention",
+      "evidence": "abstract",
+      "summary": "建立设备、数据集成、孪生仿真与应用服务四层框架，处理退火炉长周期和耦合工况。",
+      "findings": [
+        "建立设备、数据集成、孪生仿真与应用服务四层框架，处理退火炉长周期和耦合工况。",
+        "利用CNN-BiLSTM-Attention学习电耗动态，并通过增量学习适应新增生产数据。",
+        "真实铝制造企业案例中，所报告预测任务的R²均超过0.96。"
+      ],
+      "relevance": "可借鉴批次级负荷曲线预测、持续更新模型和用能计划联动。",
+      "limitations": "预测精度不是节能率；跨工厂迁移能力仍需核查。 解读依据：出版商摘要；验证层级：真实企业案例。",
+      "access": "摘要可读，全文需机构访问或购买",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S095741742502696X",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1016/j.csite.2025.106320",
+      "doi": "10.1016/j.csite.2025.106320",
+      "title": "An incremental data-driven approach for carbon emission prediction and optimization of heat treatment processes",
+      "titleZh": "增量数据驱动的热处理工艺碳排放预测与优化",
+      "journal": "Case Studies in Thermal Engineering",
+      "publishedDate": "2025-08",
+      "dateType": "卷期月份",
+      "authors": [
+        {
+          "name": "Qian Yi",
+          "orcid": "https://orcid.org/0000-0002-5130-9249"
+        },
+        {
+          "name": "Xin Wu"
+        },
+        {
+          "name": "Junkang Zhuo"
+        },
+        {
+          "name": "Congbo Li"
+        },
+        {
+          "name": "Chuanjiang Li"
+        },
+        {
+          "name": "Huajun Cao"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉",
+        "能源 AI"
+      ],
+      "method": "增量学习",
+      "evidence": "abstract",
+      "summary": "面向多品种、小批量且数据不断增加的热处理生产，构建生命周期碳排放模型。",
+      "findings": [
+        "面向多品种、小批量且数据不断增加的热处理生产，构建生命周期碳排放模型。",
+        "用EWC融合新增数据，建立EWC-BPNN碳排放预测器。",
+        "多目标优化平衡碳排放和硬度，并使用企业连续四年数据验证适用性。"
+      ],
+      "relevance": "适合把热处理品质指标与能耗、碳排放统一建模，处理生产数据持续变化。",
+      "limitations": "碳核算边界和排放因子需结合自身工厂重新定义。 解读依据：出版商摘要；验证层级：企业四年历史数据。",
+      "access": "开放获取标记；本次读取摘要",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2214157X25005805",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1016/j.fuel.2025.134836",
+      "doi": "10.1016/j.fuel.2025.134836",
+      "title": "Real-time prediction and optimization of NOx emissions using artificial intelligence and online combustion data",
+      "titleZh": "融合人工智能与在线燃烧数据的NOx实时预测和优化",
+      "journal": "Fuel",
+      "publishedDate": "2025-07-01",
+      "dateType": "卷期日期",
+      "authors": [
+        {
+          "name": "Cong Wang"
+        },
+        {
+          "name": "Jun Xu"
+        },
+        {
+          "name": "Kai Xu"
+        },
+        {
+          "name": "Long Jiang"
+        },
+        {
+          "name": "Yi Wang"
+        },
+        {
+          "name": "Sheng Su"
+        },
+        {
+          "name": "Song Hu"
+        },
+        {
+          "name": "Jun Xiang"
+        }
+      ],
+      "topics": [
+        "锅炉智能燃烧"
+      ],
+      "method": "SVR",
+      "evidence": "abstract",
+      "summary": "将在线煤质和飞灰含碳检测数据纳入NOx预测，SVR平均预测误差报告为1.06%。",
+      "findings": [
+        "将在线煤质和飞灰含碳检测数据纳入NOx预测，SVR平均预测误差报告为1.06%。",
+        "把主燃烧区二次风比例作为优化变量，高负荷案例NOx降幅达到201.91 mg/m³。",
+        "改进遗传算法用于燃烧优化，摘要提到不损失效率的现场验证。"
+      ],
+      "relevance": "适合关注软测量输入质量、煤质变化和在线检测如何真正改善控制。",
+      "limitations": "最大降幅不能外推为所有工况的平均效果。 解读依据：出版商摘要；验证层级：含现场验证。",
+      "access": "摘要及部分章节可读",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0016236125005605",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1186/s40712-025-00300-0",
+      "doi": "10.1186/s40712-025-00300-0",
+      "title": "Temperature uniformity measurement and temperature field simulation analysis of bell-type furnace for high-temperature annealing process of grain-oriented silicon steel",
+      "titleZh": "取向硅钢高温退火罩式炉的温度均匀性测量与温场仿真",
+      "journal": "Journal of Materials Science: Materials in Engineering",
+      "publishedDate": "2025-06-18",
+      "dateType": "在线发表",
+      "authors": [
+        {
+          "name": "Xiaoqian Peng"
+        },
+        {
+          "name": "Sihong Zuo"
+        },
+        {
+          "name": "Gangqiang Fan",
+          "orcid": "https://orcid.org/0000-0002-0235-262X"
+        },
+        {
+          "name": "Xing Qin"
+        },
+        {
+          "name": "Hang Yu"
+        },
+        {
+          "name": "Yilai Zhou"
+        },
+        {
+          "name": "Chuanjiang Qin"
+        },
+        {
+          "name": "Shoutian Hu"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉"
+      ],
+      "method": "温度均匀性",
+      "evidence": "abstract",
+      "summary": "结合钢卷代表点实测温度与仿真，考察不同升温速率下的温场分布。",
+      "findings": [
+        "结合钢卷代表点实测温度与仿真，考察不同升温速率下的温场分布。",
+        "识别钢卷内圈与外缘的明显温差，研究冷点与热点之间的差异。",
+        "提出兼顾生产效率的加热方案优化思路，以改善最终温度均匀性。"
+      ],
+      "relevance": "与热处理工艺优化直接相关，可参考测点设计、冷热点定义及升温曲线评价。",
+      "limitations": "需结合全文核查优化曲线、测点布置及实际适用炉型。 解读依据：出版商摘要；验证层级：实验测温与模型验证。",
+      "access": "开放获取，全文可读",
+      "sourceUrl": "https://link.springer.com/article/10.1186/s40712-025-00300-0",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1016/j.ijthermalsci.2025.109798",
+      "doi": "10.1016/j.ijthermalsci.2025.109798",
+      "title": "Study on the temperature uniformity of workpieces inside an annealing furnace",
+      "titleZh": "退火炉内工件温度均匀性研究",
+      "journal": "International Journal of Thermal Sciences",
+      "publishedDate": "2025-06",
+      "dateType": "卷期月份",
+      "authors": [
+        {
+          "name": "Xuwen Wang"
+        },
+        {
+          "name": "Zhanyong Long"
+        },
+        {
+          "name": "Kai Zhou"
+        },
+        {
+          "name": "Han Xiao"
+        },
+        {
+          "name": "Xingbang Che"
+        },
+        {
+          "name": "Junming Liao"
+        },
+        {
+          "name": "Chunbo Li"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉"
+      ],
+      "method": "温度均匀性",
+      "evidence": "abstract",
+      "summary": "建立碳化硅真空退火炉瞬态温度场模型，并用炉内热电偶测量验证。",
+      "findings": [
+        "建立碳化硅真空退火炉瞬态温度场模型，并用炉内热电偶测量验证。",
+        "保温阶段模拟与测量最大误差在3%以内，研究了550、1200和1700°C工况。",
+        "分析保温温度、工件位置与最终均匀性关系；文中工况仍有部分工件未满足工艺要求。"
+      ],
+      "relevance": "可借鉴温场验证、空间均匀性指标和装炉位置影响的研究设计。",
+      "limitations": "对象为碳化硅真空炉，向燃气金属热处理炉迁移需重新考虑对流与材料特性。 解读依据：出版商摘要；验证层级：数值模拟与测温实验。",
+      "access": "摘要及部分章节可读",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S1290072925001218",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1016/j.applthermaleng.2024.125320",
+      "doi": "10.1016/j.applthermaleng.2024.125320",
+      "title": "Digitization and greening of industrial reheating furnaces: A review of mathematical model, heating pattern, control system and energy analysis in the reheating furnace",
+      "titleZh": "工业加热炉数字化与绿色化：模型、加热制度、控制和能源分析综述",
+      "journal": "Applied Thermal Engineering",
+      "publishedDate": "2025-03-15",
+      "dateType": "卷期日期",
+      "authors": [
+        {
+          "name": "Fengsheng Qi"
+        },
+        {
+          "name": "Jianxiang Xu"
+        },
+        {
+          "name": "Yunyi Hou"
+        },
+        {
+          "name": "Baokuan Li"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉"
+      ],
+      "method": "综述",
+      "evidence": "abstract",
+      "summary": "从数字化和绿色化两个角度整理工业加热炉研究，联结建模、加热制度和控制。",
+      "findings": [
+        "从数字化和绿色化两个角度整理工业加热炉研究，联结建模、加热制度和控制。",
+        "讨论区域法、CFD和控制优化，并评估提高加热效率与降低排放的方法。",
+        "梳理转型中的研究空白，可用于建立课题全景和文献分类框架。"
+      ],
+      "relevance": "适合首次建立领域地图或撰写开题综述，再沿参考文献追踪具体方法。",
+      "limitations": "综述不是新控制方案的独立实验验证。 解读依据：出版商摘要；验证层级：综述。",
+      "access": "摘要及部分章节可读",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S1359431124029880",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1016/j.energy.2025.134804",
+      "doi": "10.1016/j.energy.2025.134804",
+      "title": "BoilerNet: Deep reinforcement learning-based combustion optimization network for pulverized coal boiler",
+      "titleZh": "BoilerNet：面向煤粉锅炉的深度强化学习燃烧优化网络",
+      "journal": "Energy",
+      "publishedDate": "2025-03-01",
+      "dateType": "卷期日期",
+      "authors": [
+        {
+          "name": "Zhi Wang"
+        },
+        {
+          "name": "Yongbo Yin"
+        },
+        {
+          "name": "Guojia Yao"
+        },
+        {
+          "name": "Kuangyu Li"
+        },
+        {
+          "name": "Yang Liu",
+          "orcid": "https://orcid.org/0000-0002-4764-7675"
+        },
+        {
+          "name": "Xuanqi Liu"
+        },
+        {
+          "name": "Zhenhao Tang"
+        },
+        {
+          "name": "Fan Zhang"
+        },
+        {
+          "name": "Xianyong Peng",
+          "orcid": "https://orcid.org/0000-0001-6992-3813"
+        },
+        {
+          "name": "Jinxing Lin"
+        },
+        {
+          "name": "Hang Zhu"
+        },
+        {
+          "name": "Huaichun Zhou"
+        }
+      ],
+      "topics": [
+        "锅炉智能燃烧",
+        "能源 AI"
+      ],
+      "method": "TR-CNN",
+      "evidence": "abstract",
+      "summary": "用可调宽度TR-CNN建立快速锅炉预测环境，再与SAC智能体交互学习燃烧策略。",
+      "findings": [
+        "用可调宽度TR-CNN建立快速锅炉预测环境，再与SAC智能体交互学习燃烧策略。",
+        "基于历史数据的仿真中，模型推理时间相较改进前缩短28.92%。",
+        "报告热效率提高0.357%、NOx降低20.244 mg/m³，并关注变负荷下蒸汽温度稳定性。"
+      ],
+      "relevance": "直接对应锅炉智能燃烧，可重点比较SAC与TD3、DDPG以及模型速度和误差的权衡。",
+      "limitations": "论文报告的是其数据和仿真条件下的效果。 解读依据：出版商摘要；验证层级：历史数据与仿真。",
+      "access": "摘要及部分章节可读",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0360544225004463",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1016/j.applthermaleng.2024.124923",
+      "doi": "10.1016/j.applthermaleng.2024.124923",
+      "title": "Dynamic combustion optimization of a pulverized coal boiler considering the wall temperature constraints: A deep reinforcement learning-based framework",
+      "titleZh": "考虑壁温约束的煤粉锅炉动态燃烧优化：深度强化学习框架",
+      "journal": "Applied Thermal Engineering",
+      "publishedDate": "2025-01-15",
+      "dateType": "卷期日期",
+      "authors": [
+        {
+          "name": "Zhi Wang"
+        },
+        {
+          "name": "Wenyuan Xue"
+        },
+        {
+          "name": "Kuangyu Li"
+        },
+        {
+          "name": "Zhenhao Tang"
+        },
+        {
+          "name": "Yang Liu"
+        },
+        {
+          "name": "Fan Zhang"
+        },
+        {
+          "name": "Shengxian Cao"
+        },
+        {
+          "name": "Xianyong Peng"
+        },
+        {
+          "name": "Edmond Q. Wu"
+        },
+        {
+          "name": "Huaichun Zhou"
+        }
+      ],
+      "topics": [
+        "锅炉智能燃烧"
+      ],
+      "method": "CS-CNN",
+      "evidence": "abstract",
+      "summary": "针对变负荷下效率、排放和超温风险，联合预测热效率、NOx和壁温。",
+      "findings": [
+        "针对变负荷下效率、排放和超温风险，联合预测热效率、NOx和壁温。",
+        "以通道选择CNN作为模型基础，并使用TD3进行快速燃烧策略决策。",
+        "框架把机组安全边界与实时决策效率同时纳入研究。"
+      ],
+      "relevance": "适合深度调峰场景下的约束优化研究，可与BoilerNet的SAC策略形成对照。",
+      "limitations": "该条不以可读摘要之外的信息填充细节。 解读依据：出版商摘要与Highlights；验证层级：历史数据与仿真。",
+      "access": "摘要可读，全文需机构访问或购买",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S1359431124025912",
+      "verifiedAt": "2026-12-02"
+    }
+  ],
+  "briefings": [
+    {
+      "id": "briefing-2026-12-02",
+      "date": "2026-12-02",
+      "title": "12月2日晨报｜NOₓ软测量、退火炉温场与低负荷优化",
+      "overview": "近14天回查并补核11月卷期记录后，本轮新增3条高相关文献：1篇燃煤锅炉NOₓ预测—优化研究、1篇电辐射连续退火炉温场研究、1篇低负荷燃煤锅炉智能优化综述。Journal of Process Control论文卷期日期为12月1日；另两篇来源只披露到2026年11月，不能据此断言其首次在线日期处于近14天内。三条均基于出版商摘要解读，未标记为全文核验。",
+      "takeaways": [
+        "煤锅炉NOₓ控制的新线索是‘图卷积软测量+智能搜索’：660 MW历史数据案例的减排幅度属于模型预测结果，适合与离线强化学习比较，不应写成现场闭环实绩。",
+        "热处理炉温度均匀性不只由控制器决定：炉体紧凑度、带材覆盖率、开口辐射延伸区与移动热负荷会系统性改变温场和出口温度。",
+        "Applied Thermal Engineering综述值得优先读：它把稳态回归、瞬态预测、系统集成和重复自动反馈分成不同证据层级，可直接用于规范数字孪生/强化学习论文的验证表述。",
+        "本轮Crossref接口不可达，DOI与题录以出版商页面核验；因此运行标记为部分完成，并保留该来源失败记录。"
+      ],
+      "paperIds": [
+        "10.1016/j.jprocont.2026.103888",
+        "10.1016/j.tsep.2026.104949",
+        "10.1016/j.applthermaleng.2026.133595"
+      ],
+      "sourcesChecked": [
+        "站内现有文献库与DOI清单（截至2026-12-02）",
+        "Elsevier / ScienceDirect：Journal of Process Control文章页",
+        "Elsevier / ScienceDirect：Thermal Science and Engineering Progress文章页",
+        "Elsevier / ScienceDirect：Applied Thermal Engineering文章页",
+        "近14天窗口与2026年11月卷期补漏检索"
+      ],
+      "sourcesFailed": [
+        "Crossref API本轮不可达，未能用其独立复核3条元数据；已以出版商原始文章页核验DOI、题名、作者、期刊与来源披露日期精度。"
+      ]
+    },
+    {
+      "id": "2026-12-02-recent",
+      "date": "2026-12-02",
+      "title": "近期新文｜控制模型与炉温优化",
+      "overview": "在2026年11月18日至12月2日的检索窗口，核验到3篇与你方向相关的新论文：1篇可做摘要导读，2篇仅核实题录。它们是本次检索结果，不代表全领域完整清单，也不等同于今天新发表。",
+      "takeaways": [
+        "锅炉控制新线索：MPC-Seq2seq将时序预测与模型预测控制结合，可与强化学习方案比较模型误差、约束处理和在线计算成本。",
+        "11月26日电阻炉ISSA-Fuzzy-PID与11月22日配风/结渣论文已核实题录，暂未获得摘要，先作为待读线索。",
+        "拓展阅读采用相关性筛选，不把所有期刊都称为顶刊；期刊优先级可在研究偏好中调整。"
+      ],
+      "paperIds": [
+        "10.3389/fmech.2026.2008043",
+        "10.1080/23307706.2026.2751980",
+        "10.1080/00102202.2026.2767151"
+      ],
+      "sourcesChecked": [
+        "Crossref 公开元数据",
+        "Frontiers 论文页",
+        "Taylor & Francis 期刊目录"
+      ],
+      "sourcesFailed": [
+        "Taylor & Francis 两篇论文摘要未获取，仅展示已核实题录。"
+      ]
+    },
+    {
+      "id": "2026-12-02-bootstrap",
+      "date": "2026-12-02",
+      "title": "启动精选｜先建立你的研究坐标",
+      "overview": "为你的研究工作台建立第一批可追溯文献：煤锅炉智能燃烧与热处理炉温度控制。这里是2025—2026年的启动精选，不是今天新发表论文的数量。所有导读基于可读摘要，工程启发为编辑判断。",
+      "takeaways": [
+        "锅炉控制：将热效率、NOₓ和壁温安全边界一起考虑，优先对比SAC、TD3与离线强化学习的适用条件。",
+        "工业炉建模：用数字孪生和物理信息模型连接温场预测、能耗与工艺质量，并区分准稳态与瞬态验证。",
+        "温度均匀性：关注测点、冷热点、装炉位置与升温曲线；代理模型的节能预测需要现场验证。"
+      ],
+      "paperIds": [
+        "10.1016/j.energy.2026.141140",
+        "10.1016/j.jclepro.2026.148923",
+        "10.1007/s10845-026-02933-0",
+        "10.1016/j.fuel.2025.137980",
+        "10.1016/j.eswa.2025.129079",
+        "10.1016/j.energy.2025.134804"
+      ],
+      "sourcesChecked": [
+        "Energy / Elsevier",
+        "Fuel / Elsevier",
+        "Applied Thermal Engineering / Elsevier",
+        "Springer Nature",
+        "Crossref 元数据"
+      ],
+      "sourcesFailed": [
+        "部分出版商全文受访问限制，仅使用可读摘要；未做全领域完整覆盖。"
+      ]
+    }
+  ],
+  "settings": {
+    "topics": [
+      "锅炉智能燃烧",
+      "热处理与工业炉",
+      "能源 AI"
+    ],
+    "keywords": [
+      "煤锅炉",
+      "强化学习燃烧优化",
+      "NOₓ控制",
+      "热处理炉温度均匀性",
+      "数字孪生"
+    ],
+    "preferredJournals": [
+      "Applied Energy",
+      "Energy",
+      "Fuel",
+      "Applied Thermal Engineering",
+      "Combustion and Flame",
+      "Progress in Energy and Combustion Science",
+      "International Journal of Heat and Mass Transfer",
+      "International Journal of Thermal Sciences",
+      "Energy Conversion and Management",
+      "Journal of Cleaner Production",
+      "Expert Systems with Applications",
+      "IEEE Transactions on Industrial Informatics",
+      "Journal of Intelligent Manufacturing",
+      "Energy and AI",
+      "中国电机工程学报",
+      "工程热物理学报",
+      "动力工程学报",
+      "热能动力工程",
+      "Nature Energy",
+      "Science",
+      "Nature"
+    ]
+  },
+  "schedule": {
+    "status": "pending",
+    "time": "08:00",
+    "timezone": "Asia/Shanghai"
+  },
+  "lastRun": null,
+  "lastUpdated": "2026-12-02T00:10:12.848Z"
+}
