@@ -942,10 +942,15 @@
     ]
   },
   "schedule": {
-    "status": "pending",
+    "status": "active",
     "time": "08:00",
     "timezone": "Asia/Shanghai"
   },
-  "lastRun": null,
+  "lastRun": {
+    "startedAt": "2026-12-02T08:04:28+08:00",
+    "completedAt": "2026-12-02T08:10:30+08:00",
+    "status": "partial",
+    "message": "源站最近一次整理有部分来源未完成，详情见晨报。"
+  },
   "lastUpdated": "2026-12-02T00:10:12.848Z"
 }
