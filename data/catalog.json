@@ -187,6 +187,119 @@
       "verifiedAt": "2026-12-02T08:07:27+08:00"
     },
     {
+      "id": "10.1016/j.icheatmasstransfer.2026.112878",
+      "doi": "10.1016/j.icheatmasstransfer.2026.112878",
+      "title": "Effect of non-uniform heating element layout on temperature uniformity in vacuum sintering furnaces",
+      "titleZh": "非均匀加热元件布局对真空烧结炉温度均匀性的影响",
+      "journal": "International Communications in Heat and Mass Transfer",
+      "publishedDate": "2026-11",
+      "dateType": "卷期月份（Crossref元数据2026-11-27重新索引）",
+      "authors": [
+        {
+          "name": "Ming-Xu Zhou"
+        },
+        {
+          "name": "Jun-Yu Cao"
+        },
+        {
+          "name": "Jian-Chang Li"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉"
+      ],
+      "method": "三维瞬态传导—辐射模型 + 角系数解析模型",
+      "evidence": "abstract",
+      "summary": "针对大长径比真空烧结炉炉门侧端面散热和辐射热流衰减，研究比较局部与全局非均匀加热元件功率布局，并用角系数模型解释轴向温场重构机制。",
+      "findings": [
+        "局部和全局非均匀布局均能改善温度均匀性；全局梯度布局报告将工件最大温差降低53.3%。",
+        "全局布局通过补偿炉门侧角系数亏缺，重建轴向热场对称性，并把径向温差限制在约10 K。",
+        "在文中完整工业加热曲线条件下，只有全局梯度布局报告全周期总能耗降低12.5%。"
+      ],
+      "relevance": "对炉温均匀性优化的直接启发是：可把分区加热功率设为轴向梯度，而非所有区等功率；同时需要用角系数、端面损失和装料状态解释冷端形成原因。",
+      "limitations": "本轮依据出版商摘要，未阅读全文；结果针对真空、辐射主导和大长径比炉型，不能直接外推到强对流或燃气热处理炉。",
+      "access": "出版商摘要可读；全文访问状态未核实",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0735193326023997",
+      "verifiedAt": "2026-12-03T08:03:36+08:00"
+    },
+    {
+      "id": "10.1016/j.jprocont.2026.103861",
+      "doi": "10.1016/j.jprocont.2026.103861",
+      "title": "Design and coordinated control of an industrial oven for rapid heating and spatial uniformity",
+      "titleZh": "面向快速升温与空间均匀性的工业烘箱设计及协同控制",
+      "journal": "Journal of Process Control",
+      "publishedDate": "2026-11",
+      "dateType": "卷期月份（Crossref元数据2026-11-27重新索引）",
+      "authors": [
+        {
+          "name": "Weinuo Chen",
+          "orcid": "https://orcid.org/0009-0001-3553-9108"
+        },
+        {
+          "name": "Xiaoli Luan"
+        },
+        {
+          "name": "Fei Liu",
+          "orcid": "https://orcid.org/0000-0001-7160-2605"
+        },
+        {
+          "name": "Falin Miao"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉",
+        "能源 AI"
+      ],
+      "method": "有限控制集MPC + 无模型自适应控制",
+      "evidence": "abstract",
+      "summary": "研究把炉体气流组织与闭环控制联合设计：用有限控制集模型预测控制调节量化加热功率，并以无模型自适应控制调节风机质量流量，在快速升温、低超调、温度均匀性与风机能耗之间协调。",
+      "findings": [
+        "270 L强制对流烘箱采用旋转对称挡板开口和同构气流路径，并在工业PLC上实现控制。",
+        "连续30 s滚动预测报告RMSE 2.01°C、R² 0.96；85°C设定下达到95%目标用时733.66 s，稳态平均偏差0.19°C、最大超调0.46°C。",
+        "开门扰动后，温度和空间均匀性指标分别在113.58 s和21.74 s内恢复至规定范围。"
+      ],
+      "relevance": "可作为热处理炉研究的‘结构—气流—加热功率—控制器’一体化范例；评价均匀性时应同时记录空间指标、超调、恢复时间与风机功耗，而不是只看单点温差。",
+      "limitations": "本轮依据出版商摘要，未阅读全文；验证对象为270 L实验烘箱平台，不能把PLC实现直接等同于大型工业热处理炉现场部署。",
+      "access": "出版商摘要可读；全文访问状态未核实",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0959152426002441",
+      "verifiedAt": "2026-12-03T08:03:36+08:00"
+    },
+    {
+      "id": "10.1016/j.jprocont.2026.103870",
+      "doi": "10.1016/j.jprocont.2026.103870",
+      "title": "Information-aware hot-charge admission and reheating control under slab-yard thermal uncertainty",
+      "titleZh": "板坯库热状态不确定性下的信息感知热装准入与加热控制",
+      "journal": "Journal of Process Control",
+      "publishedDate": "2026-11",
+      "dateType": "卷期月份（Crossref元数据2026-11-27重新索引）",
+      "authors": [
+        {
+          "name": "Dana Copot"
+        },
+        {
+          "name": "Clara M. Ionescu",
+          "orcid": "https://orcid.org/0000-0001-7685-035X"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉",
+        "能源 AI"
+      ],
+      "method": "有限情景筛选 + 鲁棒优化 + 非线性加热预测",
+      "evidence": "abstract",
+      "summary": "研究把有限情景测量筛选、非线性再加热预测、批次分配与前瞻传感选择结合，用于板坯温度不确定和加热能力受限条件下的热装准入决策。",
+      "findings": [
+        "模型采用表观热容、非线性辐射与重构表面的四控制体描述，并用独立二维参考模型校准与动作相关的偏差裕量。",
+        "在论文设定的名义抽样条件下，4项排序测量把准入数由111提高到121，平均归一化净效用提高0.3591。",
+        "作者明确指出，有限情景可行性和经验偏差裕量并不能证明工厂级安全。"
+      ],
+      "relevance": "可借鉴其‘先判断测什么，再决定如何加热’的思路，把测温信息价值、装炉能力和加热约束统一到决策层，适合数字孪生中的传感器选点与鲁棒调度研究。",
+      "limitations": "本轮依据Ghent大学机构库摘要和Crossref题录，未逐页阅读全文；经济收益依赖论文设定的抽样、观测和成本假设，不能外推为现场收益。",
+      "access": "开放获取标记；机构库摘要可读，未全文核验",
+      "sourceUrl": "https://doi.org/10.1016/j.jprocont.2026.103870",
+      "verifiedAt": "2026-12-03T08:03:36+08:00"
+    },
+    {
       "id": "10.1016/j.tsep.2026.104949",
       "doi": "10.1016/j.tsep.2026.104949",
       "title": "Effects of enclosure compactness and strip coverage on moving-strip heating in an electric radiant furnace",
@@ -824,6 +937,31 @@
   ],
   "briefings": [
     {
+      "id": "briefing-2026-12-03",
+      "date": "2026-12-03",
+      "title": "12月3日晨报｜炉温均匀性从结构、功率分区走向鲁棒决策",
+      "overview": "本轮在2026年11月19日至12月3日的公开记录回查中，补入3条Crossref于11月27日重新索引的高相关文献。三篇卷期日期均为2026年11月，属于迟到元数据，不是12月3日当天新发表。内容覆盖强制对流烘箱协同控制、真空烧结炉非均匀加热布局，以及钢坯热装与再加热鲁棒决策；均按摘要证据解读，未标记全文核验。",
+      "takeaways": [
+        "炉温均匀性应从‘单一控制器整定’升级为结构—气流—功率协同设计：270 L烘箱案例把MPC加热功率与无模型风量控制结合，并用开门扰动恢复时间验证动态性能。",
+        "真空炉的冷端问题可转化为分区功率设计：全局轴向梯度布局通过补偿炉门侧角系数亏缺，同时改善最大温差和全周期能耗；但结论仅适用于文中的辐射主导炉型。",
+        "数字孪生的传感器不应只追求‘多’：热装研究先评估测量信息价值，再联合板坯准入、批次分配与加热能力约束，为测点选择和鲁棒调度提供了可复用框架。",
+        "三篇均值得读，其中优先建议先读工业烘箱协同控制论文：它同时给出结构设计、控制器、PLC实现、稳态误差、超调和扰动恢复指标，验证链条最完整。"
+      ],
+      "paperIds": [
+        "10.1016/j.jprocont.2026.103861",
+        "10.1016/j.icheatmasstransfer.2026.112878",
+        "10.1016/j.jprocont.2026.103870"
+      ],
+      "sourcesChecked": [
+        "站内研究偏好、更新说明与18篇既有DOI清单",
+        "Crossref DOI元数据：3篇记录的题名、作者、期刊、卷期月份与索引日期",
+        "Elsevier / ScienceDirect：工业烘箱与真空烧结炉原始文章页",
+        "Ghent University机构库：钢坯热装与再加热控制摘要",
+        "中国电机工程学报、工程热物理学报、动力工程学报相关公开页面检索（本轮未发现可核实新增）"
+      ],
+      "sourcesFailed": []
+    },
+    {
       "id": "briefing-2026-12-02",
       "date": "2026-12-02",
       "title": "12月2日晨报｜NOₓ软测量、退火炉温场与低负荷优化",
@@ -947,10 +1085,10 @@
     "timezone": "Asia/Shanghai"
   },
   "lastRun": {
-    "startedAt": "2026-12-02T08:04:28+08:00",
-    "completedAt": "2026-12-02T08:10:30+08:00",
-    "status": "partial",
-    "message": "源站最近一次整理有部分来源未完成，详情见晨报。"
+    "startedAt": "2026-12-03T08:01:07+08:00",
+    "completedAt": "2026-12-03T08:05:00+08:00",
+    "status": "success",
+    "message": "源站最近一次整理已完成。"
   },
-  "lastUpdated": "2026-12-02T00:10:12.848Z"
+  "lastUpdated": "2026-12-03T00:05:06.316Z"
 }
