@@ -141,6 +141,111 @@
       "verifiedAt": "2026-12-02"
     },
     {
+      "id": "10.1016/j.jclepro.2026.149819",
+      "doi": "10.1016/j.jclepro.2026.149819",
+      "title": "Interpretable prediction of boiler NOx under load-ramping conditions using an attention-based spatio-temporal graph convolutional network",
+      "titleZh": "基于注意力时空图卷积网络的变负荷锅炉NOₓ可解释预测",
+      "journal": "Journal of Cleaner Production",
+      "publishedDate": "2026-11-08",
+      "dateType": "出版商卷期日期",
+      "authors": [
+        {
+          "name": "Yongqing Zhou"
+        },
+        {
+          "name": "Yuchen Fan"
+        },
+        {
+          "name": "Chang Wei"
+        },
+        {
+          "name": "Xin Liu"
+        },
+        {
+          "name": "Chi Li"
+        },
+        {
+          "name": "Xinying Li"
+        },
+        {
+          "name": "Heyang Wang",
+          "orcid": "https://orcid.org/0000-0002-4343-9043"
+        }
+      ],
+      "topics": [
+        "锅炉智能燃烧",
+        "能源 AI"
+      ],
+      "method": "注意力时空图卷积网络（AST-GCN）",
+      "evidence": "abstract",
+      "summary": "针对燃煤机组升降负荷时NOₓ形成受多变量空间耦合和历史状态影响的问题，作者以时空图卷积联合空间、时间注意力预测SCR入口NOₓ，并用注意力权重解释关键变量和历史时段贡献。",
+      "findings": [
+        "600 MW锅炉案例中，AST-GCN报告MAE 7.67 mg/Nm³、RMSE 9.53 mg/Nm³、MAPE 2.51%。",
+        "相较表现最好的基准模型，论文报告MAE降低39.22%。",
+        "时间注意力分析显示变负荷期间预测更依赖历史运行状态；空间注意力用于识别对NOₓ预测贡献较强的运行参数。"
+      ],
+      "relevance": "可作为低氮控制的前置软测量模型，尤其适合与稳态模型比较；研究设计上应按升负荷、降负荷和稳态分别验证，并把注意力解释与可调操纵量区分开。",
+      "limitations": "本轮依据出版商摘要，未阅读全文；指标来自单个600 MW案例，注意力权重也不等同于因果关系或可直接执行的控制策略。",
+      "access": "出版商摘要可读；全文访问状态未核实",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0959652626023619",
+      "verifiedAt": "2026-12-04T08:04:00+08:00"
+    },
+    {
+      "id": "10.1016/j.egyai.2026.100946",
+      "doi": "10.1016/j.egyai.2026.100946",
+      "title": "Structure-preserving Virtualized Twin Control framework for time-evolving optimal ammonia combustion",
+      "titleZh": "面向时变氨燃烧优化的结构保持虚拟化孪生控制框架",
+      "journal": "Energy and AI",
+      "publishedDate": "2026-11-03",
+      "dateType": "正式版本日期（机构库；卷期为2026-12，Crossref于2026-11-30重新索引）",
+      "authors": [
+        {
+          "name": "Ryotaro Magoshi"
+        },
+        {
+          "name": "Shinya Sawada",
+          "orcid": "https://orcid.org/0000-0002-2264-4910"
+        },
+        {
+          "name": "Kokoro Konishi"
+        },
+        {
+          "name": "Fugo Wakashiro"
+        },
+        {
+          "name": "Hiroto Tsuchiya",
+          "orcid": "https://orcid.org/0009-0002-7922-0083"
+        },
+        {
+          "name": "Noriaki Nakatsuka"
+        },
+        {
+          "name": "Tsukasa Hori"
+        },
+        {
+          "name": "Fumiteru Akamatsu"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉",
+        "能源 AI",
+        "低氮燃烧"
+      ],
+      "method": "分层深度强化学习 + Transformer-GRU + 约束MPC",
+      "evidence": "abstract",
+      "summary": "研究提出虚拟化孪生控制框架，以装置输入—输出响应方向约束机器学习模型的敏感性一致性；分层深度强化学习设定多目标运行目标，Transformer-GRU表征瞬态动力学并嵌入约束MPC，用于氨燃烧炉的时变闭环优化。",
+      "findings": [
+        "框架在100 kW级氨燃烧炉上实施，联合管理炉效指标、NOₓ、未燃NH₃、炉温和温度分布。",
+        "闭环实验展示了多目标约束优化；测量噪声、过程变量偏差、收紧温度约束和执行延迟测试中，系统保持有界且未发散。",
+        "研究用局部充分下降条件连接模型—装置偏差、敏感性方向不一致与控制增量，为策略从模型转移到物理装置提供约束依据。"
+      ],
+      "relevance": "虽非煤粉锅炉，但对强化学习燃烧优化很有参考价值：可把强化学习放在目标层，把瞬态预测与硬约束交给MPC，并用响应方向一致性降低数字孪生模型误差导致的错误控制方向。",
+      "limitations": "本轮依据出版商摘要与大阪大学正式版本记录，未逐页阅读全文；燃料为氨、装置为100 kW级炉，不能直接外推到煤锅炉或大型热处理炉。",
+      "access": "开放获取；本轮完成摘要核验，未全文核验",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2666546826002727",
+      "verifiedAt": "2026-12-04T08:04:00+08:00"
+    },
+    {
       "id": "10.1016/j.applthermaleng.2026.133595",
       "doi": "10.1016/j.applthermaleng.2026.133595",
       "title": "Data-driven and intelligent optimisation of coal-fired utility boilers under flexible low-load operation: a review",
@@ -575,6 +680,50 @@
       "verifiedAt": "2026-12-02"
     },
     {
+      "id": "10.1109/tii.2026.3722566",
+      "doi": "10.1109/tii.2026.3722566",
+      "title": "Flexible AI-Reduced-Order Digital Twin Modeling for Industrial Furnace Combustion Fields",
+      "titleZh": "面向工业炉燃烧场的柔性AI降阶数字孪生建模",
+      "journal": "IEEE Transactions on Industrial Informatics",
+      "publishedDate": "2026",
+      "dateType": "Crossref仅提供出版年份",
+      "authors": [
+        {
+          "name": "Xinyi Wang",
+          "orcid": "https://orcid.org/0009-0003-4265-2250"
+        },
+        {
+          "name": "Zhipeng Chen",
+          "orcid": "https://orcid.org/0000-0002-5890-3072"
+        },
+        {
+          "name": "Jiaqing Huang",
+          "orcid": "https://orcid.org/0009-0001-9302-6108"
+        },
+        {
+          "name": "Weihua Gui",
+          "orcid": "https://orcid.org/0000-0003-0312-436X"
+        },
+        {
+          "name": "Chunhua Yang",
+          "orcid": "https://orcid.org/0000-0002-3770-9887"
+        }
+      ],
+      "topics": [
+        "热处理与工业炉",
+        "能源 AI"
+      ],
+      "method": "",
+      "evidence": "metadata",
+      "summary": "",
+      "findings": [],
+      "relevance": "题名直接对应工业炉燃烧场的AI降阶数字孪生建模，可作为后续阅读全文候选；在获得IEEE原始摘要或全文前，不解读具体网络结构、精度或实时性结果。",
+      "limitations": "本轮仅由Crossref核实题名、作者、期刊、DOI和出版年份；IEEE原始摘要未成功获取，因此不生成摘要或研究结论。",
+      "access": "仅题录；原始摘要与全文未核验",
+      "sourceUrl": "https://doi.org/10.1109/TII.2026.3722566",
+      "verifiedAt": "2026-12-04T08:04:00+08:00"
+    },
+    {
       "id": "10.1016/j.csite.2025.106320",
       "doi": "10.1016/j.csite.2025.106320",
       "title": "An incremental data-driven approach for carbon emission prediction and optimization of heat treatment processes",
@@ -937,6 +1086,32 @@
   ],
   "briefings": [
     {
+      "id": "briefing-2026-12-04",
+      "date": "2026-12-04",
+      "title": "12月4日晨报｜变负荷NOₓ预测与结构保持孪生控制",
+      "overview": "本轮新增3条高相关记录：Energy and AI氨燃烧虚拟化孪生控制论文由Crossref于11月30日重新索引，处于近14天补漏窗口；Journal of Cleaner Production燃煤锅炉变负荷NOₓ预测论文及IEEE工业炉燃烧场数字孪生题录属于优先期刊补录。三篇都不是12月4日当天新发表。前两篇按摘要解读，IEEE条目因原始摘要未获取，仅保存题录。",
+      "takeaways": [
+        "优先阅读Energy and AI论文：它把分层强化学习用于多目标目标设定，把Transformer-GRU瞬态模型和硬约束放入MPC，并在100 kW级氨燃烧炉上完成闭环与扰动鲁棒性测试。",
+        "燃煤锅炉NOₓ预测不能只使用稳态样本：600 MW案例显示，变负荷阶段对历史运行状态依赖更强，升负荷、降负荷和稳态应分别建模或至少分层验证。",
+        "注意力权重可用于筛查关键变量和关键时间段，但不等同于因果关系，也不自动说明某变量可以安全地作为控制操纵量。",
+        "IEEE工业炉燃烧场AI降阶数字孪生论文目前只完成题录核验；在取得原始摘要或全文前，不采用二手页面中的网络结构、延迟或精度数据。"
+      ],
+      "paperIds": [
+        "10.1016/j.egyai.2026.100946",
+        "10.1016/j.jclepro.2026.149819",
+        "10.1109/tii.2026.3722566"
+      ],
+      "sourcesChecked": [
+        "站内研究偏好、更新说明与21篇既有DOI清单",
+        "Crossref DOI元数据：3篇题名、作者、期刊与日期精度",
+        "Elsevier / ScienceDirect：Energy and AI及Journal of Cleaner Production原始文章页",
+        "大阪大学机构库：Energy and AI正式版本日期与开放获取状态"
+      ],
+      "sourcesFailed": [
+        "IEEE Xplore原始摘要本轮未获取；10.1109/TII.2026.3722566仅按Crossref题录写入，不生成摘要或发现。"
+      ]
+    },
+    {
       "id": "briefing-2026-12-03",
       "date": "2026-12-03",
       "title": "12月3日晨报｜炉温均匀性从结构、功率分区走向鲁棒决策",
@@ -1085,10 +1260,10 @@
     "timezone": "Asia/Shanghai"
   },
   "lastRun": {
-    "startedAt": "2026-12-03T08:01:07+08:00",
-    "completedAt": "2026-12-03T08:05:00+08:00",
-    "status": "success",
-    "message": "源站最近一次整理已完成。"
+    "startedAt": "2026-12-04T08:01:03+08:00",
+    "completedAt": "2026-12-04T08:05:00+08:00",
+    "status": "partial",
+    "message": "源站最近一次整理有部分来源未完成，详情见晨报。"
   },
-  "lastUpdated": "2026-12-03T00:05:06.316Z"
+  "lastUpdated": "2026-12-04T00:04:43.032Z"
 }
