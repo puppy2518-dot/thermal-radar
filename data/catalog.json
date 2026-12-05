@@ -635,6 +635,47 @@
       "verifiedAt": "2026-12-02"
     },
     {
+      "id": "10.1016/j.fuel.2025.137323",
+      "doi": "10.1016/j.fuel.2025.137323",
+      "title": "Mechanistic insights into Multi-Stage NOx reduction and operational optimization of biomass gasification Syngas-Coal Co-Firing in a 600 MW tangential pulverized coal boiler",
+      "titleZh": "600 MW切圆煤粉锅炉生物质气化合成气—煤协同燃烧的多阶段NOₓ还原机理与运行优化",
+      "journal": "Fuel",
+      "publishedDate": "2026-03",
+      "dateType": "卷期月份（Crossref于2026-12-04重新索引）",
+      "authors": [
+        {
+          "name": "Xudong Yang"
+        },
+        {
+          "name": "Zhongyang Luo",
+          "orcid": "https://orcid.org/0000-0001-8764-2986"
+        },
+        {
+          "name": "Qinhui Wang"
+        },
+        {
+          "name": "Chunjiang Yu"
+        }
+      ],
+      "topics": [
+        "锅炉智能燃烧",
+        "低氮燃烧"
+      ],
+      "method": "实验与数值模拟结合",
+      "evidence": "abstract",
+      "summary": "研究以600 MW切圆煤粉锅炉为对象，考察生物质气化合成气与煤协同燃烧时炉膛高度方向的NO生成—还原演化，并比较合成气流量、喷入位置和锅炉负荷对NO排放及运行优化的影响。",
+      "findings": [
+        "作者将炉内NO沿高度的变化概括为先增加、在过渡区经均相与非均相反应降低、随后随燃料型NO占主导而趋稳的多阶段过程。",
+        "摘要报告引入生物质合成气后总NO排放相较纯煤燃烧降低8.03%；较低负荷下因还原停留时间和气固作用增强，降NO效果更明显。",
+        "论文报告6%–8%生物质热量比和较低喷入位置具有较优表现，但这些定量结果对应其特定锅炉、燃料和模拟条件。"
+      ],
+      "relevance": "对煤锅炉NOₓ控制的启发是把还原剂喷入位置、负荷和停留时间统一考虑；也可为强化学习奖励函数增加合成气比例、喷入层位及分段NO形成约束。",
+      "limitations": "本轮依据出版商摘要和作者预印本摘要，未逐页阅读全文；协同燃料为生物质气化合成气，定量降幅不能直接外推到纯煤机组或其他炉型。",
+      "access": "出版商摘要与作者预印本摘要可读；未全文核验",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0016236125030480",
+      "verifiedAt": "2026-12-05T08:01:21+08:00"
+    },
+    {
       "id": "10.1016/j.eswa.2025.129079",
       "doi": "10.1016/j.eswa.2025.129079",
       "title": "Digital twin-empowered power consumption prediction for energy-intensive aluminum annealing furnaces",
@@ -722,6 +763,53 @@
       "access": "仅题录；原始摘要与全文未核验",
       "sourceUrl": "https://doi.org/10.1109/TII.2026.3722566",
       "verifiedAt": "2026-12-04T08:04:00+08:00"
+    },
+    {
+      "id": "10.1016/j.egyai.2025.100530",
+      "doi": "10.1016/j.egyai.2025.100530",
+      "title": "Online prediction of combustion temperature field in a furnace from operating parameters and multi-point temperature data",
+      "titleZh": "基于运行参数与多点温度数据的炉膛燃烧温度场在线预测",
+      "journal": "Energy and AI",
+      "publishedDate": "2025-09",
+      "dateType": "卷期月份（Crossref于2026-12-04重新索引）",
+      "authors": [
+        {
+          "name": "Shipeng Ren"
+        },
+        {
+          "name": "Yuan An"
+        },
+        {
+          "name": "Yang Pu"
+        },
+        {
+          "name": "Yikang Liu"
+        },
+        {
+          "name": "Chun Lou",
+          "orcid": "https://orcid.org/0000-0003-3302-7210"
+        },
+        {
+          "name": "Mooktzeng Lim"
+        }
+      ],
+      "topics": [
+        "锅炉智能燃烧",
+        "能源 AI"
+      ],
+      "method": "转置卷积神经网络（TCNN）",
+      "evidence": "abstract",
+      "summary": "研究面向350 MW燃煤锅炉，将DCS运行参数与多点温度数据共同输入转置卷积神经网络，用于在线重建炉膛燃烧温度场，并考察温度测点信息对跨工况泛化能力的改善。",
+      "findings": [
+        "数据集中的温度场来自热辐射成像模型反演，运行参数来自机组DCS。",
+        "TCNN利用上采样特性建立运行参数、多点温度与二维温度场之间的映射。",
+        "作者报告加入多点温度数据能够改善温度场预测模型的泛化能力，且模拟研究中测点数量增加时泛化能力继续提升。"
+      ],
+      "relevance": "可用于数字孪生中的炉内不可测状态重建；研究设计上应比较仅DCS、DCS加少量测点和多测点三种输入，并评估探头清灰、测点失效和变负荷时的连续预测能力。",
+      "limitations": "本轮依据出版商页面与可读摘要，未阅读全文；摘要提到模拟研究中的多点温度来自热辐射成像模型正向计算，真实测点噪声、漂移和失效下的效果仍需核查。",
+      "access": "开放获取；本轮完成摘要核验，未全文核验",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S266654682500062X",
+      "verifiedAt": "2026-12-05T08:01:21+08:00"
     },
     {
       "id": "10.1016/j.csite.2025.106320",
@@ -1086,6 +1174,31 @@
   ],
   "briefings": [
     {
+      "id": "briefing-2026-12-05",
+      "date": "2026-12-05",
+      "title": "12月5日晨报｜分阶段降NOₓ与炉膛温度场在线重建",
+      "overview": "本轮补入2篇由Crossref于12月4日晚重新索引的高相关既有论文：Fuel的600 MW煤—生物质合成气协同燃烧降NOₓ研究，以及Energy and AI的350 MW煤粉锅炉炉膛温度场在线预测。两篇均不是12月5日当天新发表，均按摘要证据解读。另发现一条Fuel未来卷期记录，但无法核实首次在线日期和原始摘要，依站内规则暂不写入。",
+      "takeaways": [
+        "煤锅炉NOₓ应按炉膛高度分阶段理解：挥发分析出和热力型NO先使浓度升高，过渡区均相/非均相反应降低NO，后段再随燃料型NO占比变化趋稳。",
+        "600 MW协同燃烧案例提示，合成气比例、喷入层位、负荷和还原停留时间需要联合优化；论文所报8.03%降NO结果不能直接迁移到纯煤或其他炉型。",
+        "炉膛数字孪生可把DCS运行参数与少量温度观测融合，再由TCNN重建整个温度场；相较只用运行参数，增加测点有助于改善跨工况泛化。",
+        "值得优先读Energy and AI温度场论文，并重点核查真实测点噪声、探头清灰与失效情况下的连续预测能力，因为摘要中的多点温度模拟仍不能代替长期现场验证。"
+      ],
+      "paperIds": [
+        "10.1016/j.fuel.2025.137323",
+        "10.1016/j.egyai.2025.100530"
+      ],
+      "sourcesChecked": [
+        "站内研究偏好、更新说明与24篇既有DOI清单",
+        "Crossref 2026-12-04至2026-12-05索引增量：煤锅炉、炉温均匀性、工业炉数字孪生、燃烧强化学习",
+        "Elsevier / ScienceDirect：Fuel与Energy and AI原始文章页",
+        "作者公开预印本摘要：600 MW煤—生物质合成气协同燃烧研究"
+      ],
+      "sourcesFailed": [
+        "10.1016/j.fuel.2026.142534的Crossref卷期日期为2027-03，但出版商原始页面和首次在线日期本轮无法核实；未将其作为当天新增，也未写入摘要结论。"
+      ]
+    },
+    {
       "id": "briefing-2026-12-04",
       "date": "2026-12-04",
       "title": "12月4日晨报｜变负荷NOₓ预测与结构保持孪生控制",
@@ -1260,10 +1373,10 @@
     "timezone": "Asia/Shanghai"
   },
   "lastRun": {
-    "startedAt": "2026-12-04T08:01:03+08:00",
-    "completedAt": "2026-12-04T08:05:00+08:00",
+    "startedAt": "2026-12-05T07:58:32+08:00",
+    "completedAt": "2026-12-05T08:03:00+08:00",
     "status": "partial",
     "message": "源站最近一次整理有部分来源未完成，详情见晨报。"
   },
-  "lastUpdated": "2026-12-04T00:04:43.032Z"
+  "lastUpdated": "2026-12-05T00:02:38.350Z"
 }
