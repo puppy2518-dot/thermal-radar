@@ -41,6 +41,103 @@
       "verifiedAt": "2026-12-02T08:07:27+08:00"
     },
     {
+      "id": "10.1016/j.cnt.2026.100025",
+      "doi": "10.1016/j.cnt.2026.100025",
+      "title": "Experimental study on NOx formation and combustion characteristics of lean coal in the dense-phase zone of a circulating fluidized bed boiler",
+      "titleZh": "循环流化床锅炉密相区贫煤NOₓ生成与燃烧特性的实验研究",
+      "journal": "Carbon Neutral Technologies",
+      "publishedDate": "2026-12",
+      "dateType": "出版社卷期月份",
+      "authors": [
+        {
+          "name": "Yiyang Ni"
+        },
+        {
+          "name": "Liye Wang"
+        },
+        {
+          "name": "Baosheng Jin"
+        },
+        {
+          "name": "Bingjun Ma"
+        },
+        {
+          "name": "Weidong Lin"
+        },
+        {
+          "name": "Xiaofeng Wu"
+        },
+        {
+          "name": "Yaji Huang"
+        }
+      ],
+      "topics": [
+        "煤锅炉",
+        "循环流化床",
+        "NOₓ控制",
+        "贫煤燃烧"
+      ],
+      "method": "搭建小型流化床试验台模拟CFB密相区，在一次风供给条件下考察温度、表观流化速度、空气燃料比及煤粉粒径对初始NOₓ形成和碳转化的影响。",
+      "evidence": "abstract",
+      "summary": "研究用小型流化床试验分析贫煤在循环流化床密相区的初始NOₓ形成与燃烧特性。摘要显示，在其试验范围内，温度、流化速度、空气燃料比以及颗粒粒径和分布共同影响初始NOₓ与碳转化，降低NOₓ与保持燃尽之间存在明确权衡。",
+      "findings": [
+        "摘要报告在一次风、空气燃料比0.5的模拟密相区条件下，初始NOₓ随温度升高和表观流化速度降低而下降。",
+        "提高空气燃料比会增加初始NOₓ，同时更高温度、较低表观气速和较高空气燃料比有利于碳转化。",
+        "较小平均粒径和较窄粒径分布在该试验中表现出更好的燃烧特性与更低的初始NOₓ。"
+      ],
+      "relevance": "可为CFB煤锅炉低NOₓ运行中的床温、一次风和燃料粒度协同约束提供机理先验，也可作为数据驱动优化或强化学习奖励/安全边界的物理依据。",
+      "limitations": "本轮依据开放出版社摘要，未阅读全文；装置为小型密相区模拟试验，结论不能直接替代大型CFB整炉、二次风及后处理系统下的验证。",
+      "access": "开放获取；出版社摘要可读；未核验全文",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S305066032600013X",
+      "verifiedAt": "2026-12-06T08:04:46+08:00"
+    },
+    {
+      "id": "10.1016/j.rineng.2026.112072",
+      "doi": "10.1016/j.rineng.2026.112072",
+      "title": "Numerical and techno-economic analysis of NH3 co-firing in a pulverized coal boiler",
+      "titleZh": "煤粉锅炉氨混烧的数值与技术经济分析",
+      "journal": "Results in Engineering",
+      "publishedDate": "2026-12",
+      "dateType": "Crossref与出版社卷期月份",
+      "authors": [
+        {
+          "name": "I Nyoman Agus Adi Saputra",
+          "orcid": "https://orcid.org/0000-0002-8925-0510"
+        },
+        {
+          "name": "Prabowo",
+          "orcid": "https://orcid.org/0009-0007-2337-3685"
+        },
+        {
+          "name": "Tri Vicca Kusumadewi",
+          "orcid": "https://orcid.org/0000-0001-6853-4517"
+        },
+        {
+          "name": "Ardi Nugroho"
+        }
+      ],
+      "topics": [
+        "煤粉锅炉",
+        "氨煤混烧",
+        "NOₓ控制",
+        "炉内温度分布",
+        "技术经济性"
+      ],
+      "method": "针对210 MW切圆煤粉锅炉，使用ANSYS Fluent耦合湍流、燃烧、离散相与辐射模型，对固定10%氨能量份额下不同燃烧器层注氨位置及分布式方案进行CFD和简化CO₂减排成本比较。",
+      "evidence": "abstract",
+      "summary": "论文比较210 MW切圆煤粉锅炉在不同燃烧器层注氨时的温度场、NOₓ、燃尽与简化减排成本。摘要显示注氨位置对炉内热行为和污染物权衡影响显著；在作者设定的10%氨混烧与数值模型范围内，C层注入给出最有利的综合表现。",
+      "findings": [
+        "摘要报告C层注氨方案在所比较方案中取得最高的CO₂和NOₓ降幅，分别为6.73%和41.18%，同时维持相对较低的未燃碳倾向。",
+        "在相同氨能量份额下，简化CO₂避免成本主要受实际CO₂减排效果影响，因此注入位置会同时改变技术与经济评价。",
+        "注氨位置显著改变炉膛温度分布、NOₓ抑制和燃尽表现，说明混烧改造不能只按总掺氨比例设计。"
+      ],
+      "relevance": "对煤锅炉NOₓ控制与温度场优化的启发是把氨注入层位作为关键可控变量，并在优化目标中同时加入温度分布、NOₓ、未燃碳和成本；可作为数字孪生或MPC/RL场景设计的候选变量集。",
+      "limitations": "本轮仅核验开放出版社摘要，未阅读全文；结果限于固定10%混烧比例、简化反应机理和初步技术经济假设，且未完成氨逃逸与工程改造成本的现场验证。",
+      "access": "开放获取；出版社摘要可读；未核验全文",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2590123026030938",
+      "verifiedAt": "2026-12-06T08:04:46+08:00"
+    },
+    {
       "id": "10.1080/23307706.2026.2751980",
       "doi": "10.1080/23307706.2026.2751980",
       "title": "Design of a resistance heating furnace temperature control system based on ISSA-Fuzzy-PID",
@@ -139,6 +236,55 @@
       "access": "Crossref题录可读；摘要及全文未获取",
       "sourceUrl": "https://www.tandfonline.com/doi/full/10.1080/00102202.2026.2767151",
       "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1016/j.jclepro.2026.149802",
+      "doi": "10.1016/j.jclepro.2026.149802",
+      "title": "Uncertainty-aware probabilistic dynamics and trust-guided model-based hierarchical reinforcement learning for combustion performance improvement and carbon emission reduction",
+      "titleZh": "面向燃烧性能提升与碳减排的不确定性感知概率动力学与信任引导模型式分层强化学习",
+      "journal": "Journal of Cleaner Production",
+      "publishedDate": "2026-11-15",
+      "dateType": "出版社卷期发布日期",
+      "authors": [
+        {
+          "name": "Deyue Qin"
+        },
+        {
+          "name": "Jianxiang Xu"
+        },
+        {
+          "name": "Yanxing Zhang"
+        },
+        {
+          "name": "Changjun Wang",
+          "orcid": "https://orcid.org/0000-0003-1034-757X"
+        },
+        {
+          "name": "Wenjie Rong"
+        },
+        {
+          "name": "Baokuan Li"
+        }
+      ],
+      "topics": [
+        "强化学习燃烧优化",
+        "不确定性约束",
+        "燃烧减排",
+        "数字孪生代理环境"
+      ],
+      "method": "以混合Student-t分布表征不确定性的概率动力学代理，结合信任引导反事实规划、分层强化学习管理器/执行器和元监督器进行燃烧—排放协同控制。",
+      "evidence": "abstract",
+      "summary": "论文提出不确定性感知的模型式分层强化学习框架：概率代理刻画燃烧温度、火焰高度、火焰体积与碳排放的耦合演化，并用预测性能和不确定性共同筛选子目标，从而在不直接扰动真实过程的条件下训练风险受控的燃烧优化策略。摘要报告该框架能识别和拒绝高风险目标，并在所设验证环境中兼顾跟踪性能、控制稳定性与减排目标。",
+      "findings": [
+        "摘要报告信任引导机制平均拒绝40.5%的高风险候选目标，并识别超过84290个潜在约束违例。",
+        "摘要报告在高负荷条件下燃烧温度不确定性约降低37%，相较确定性基线维持更小的中位跟踪误差。",
+        "框架把长期减排目标、细粒度燃烧控制和风险监督分层组织，以降低模型式强化学习在约束场景中的探索风险。"
+      ],
+      "relevance": "对煤锅炉强化学习优化的直接启发是：奖励函数之外还应显式建模代理不确定性、候选动作风险和约束违例，并把高层目标分配与底层执行分开。该启发属于面向用户课题的延伸，不等同于论文已在煤粉锅炉现场闭环验证。",
+      "limitations": "本轮仅核验出版社摘要和Crossref题录，未阅读全文；摘要中的指标来自论文所设代理与课程式验证环境，不能外推为电站现场节能减排收益。",
+      "access": "出版社摘要可读；未核验全文",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0959652626023449",
+      "verifiedAt": "2026-12-06T08:04:46+08:00"
     },
     {
       "id": "10.1016/j.jclepro.2026.149819",
@@ -1174,6 +1320,33 @@
   ],
   "briefings": [
     {
+      "id": "briefing-2026-12-06",
+      "date": "2026-12-06",
+      "title": "热研雷达晨报 · 2026年12月6日",
+      "overview": "本轮补入3条此前未入库的高相关摘要记录：2条为2026年12月卷期的煤锅炉研究，1条为偏好期刊Journal of Cleaner Production的高相关强化学习漏检记录。均经DOI与出版社原始文章页核验，未阅读全文；另有1条Fuel未来卷期候选仍因首次在线日期和原始摘要无法核实而暂缓。",
+      "takeaways": [
+        "值得优先读：不确定性感知的模型式分层强化学习把代理不确定性、风险目标筛选和约束监督引入燃烧优化，适合作为煤锅炉安全强化学习框架的对照。",
+        "CFB贫煤试验提示NOₓ与碳转化不能分开优化；床温、一次风/流化速度、空气燃料比和粒度应共同进入控制边界。",
+        "210 MW煤粉炉氨混烧研究表明注氨层位会同时改变温度场、NOₓ、燃尽与减排成本，适合纳入数字孪生情景变量与多目标优化。",
+        "研究启发：可把机理试验给出的安全域用于约束离线强化学习，再以不确定性感知代理筛除高风险动作，避免只追求单一NOₓ指标。",
+        "Fuel候选10.1016/j.fuel.2026.142534仍只有2027年3月卷期元数据，没有可核实首次在线日期，未作为本日新增。"
+      ],
+      "paperIds": [
+        "10.1016/j.jclepro.2026.149802",
+        "10.1016/j.cnt.2026.100025",
+        "10.1016/j.rineng.2026.112072"
+      ],
+      "sourcesChecked": [
+        "站内研究偏好、更新说明2026-12-02.1与现有26条DOI清单",
+        "Crossref近14天索引增量、逐篇DOI元数据与12月5日重索引记录",
+        "Elsevier/ScienceDirect原始文章页与可读摘要",
+        "偏好期刊及煤锅炉、强化学习、NOₓ、炉温均匀性、数字孪生主题检索"
+      ],
+      "sourcesFailed": [
+        "Fuel候选10.1016/j.fuel.2026.142534仅显示2027年3月卷期，Crossref无published-online字段，出版社原始摘要和首次在线日期仍不可核实，继续暂缓。"
+      ]
+    },
+    {
       "id": "briefing-2026-12-05",
       "date": "2026-12-05",
       "title": "12月5日晨报｜分阶段降NOₓ与炉膛温度场在线重建",
@@ -1373,10 +1546,10 @@
     "timezone": "Asia/Shanghai"
   },
   "lastRun": {
-    "startedAt": "2026-12-05T07:58:32+08:00",
-    "completedAt": "2026-12-05T08:03:00+08:00",
+    "startedAt": "2026-12-06T08:01:13+08:00",
+    "completedAt": "2026-12-06T08:07:00+08:00",
     "status": "partial",
     "message": "源站最近一次整理有部分来源未完成，详情见晨报。"
   },
-  "lastUpdated": "2026-12-05T00:02:38.350Z"
+  "lastUpdated": "2026-12-06T00:06:48.258Z"
 }
