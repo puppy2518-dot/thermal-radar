@@ -627,6 +627,58 @@
       "verifiedAt": "2026-12-02T08:07:27+08:00"
     },
     {
+      "id": "10.1016/j.icheatmasstransfer.2026.112154",
+      "doi": "10.1016/j.icheatmasstransfer.2026.112154",
+      "title": "An improved physics-informed neural network for the real-time reconstruction of three-dimensional temperature field of steel billets in reheating furnaces",
+      "titleZh": "用于加热炉钢坯三维温度场实时重构的改进物理信息神经网络",
+      "journal": "International Communications in Heat and Mass Transfer",
+      "publishedDate": "2026-10",
+      "dateType": "Crossref与出版社卷期月份",
+      "authors": [
+        {
+          "name": "Zhuo Wang"
+        },
+        {
+          "name": "Guojun Li"
+        },
+        {
+          "name": "Xin Zhang"
+        },
+        {
+          "name": "Shimao Jiang"
+        },
+        {
+          "name": "Lan Wang"
+        },
+        {
+          "name": "Zhi Yi"
+        },
+        {
+          "name": "Linyang Wei"
+        }
+      ],
+      "topics": [
+        "加热炉",
+        "钢坯温度场",
+        "温度均匀性",
+        "物理信息神经网络",
+        "数字孪生状态估计"
+      ],
+      "method": "构建改进物理信息神经网络，将瞬态热传导方程的离散形式作为物理约束嵌入损失函数，利用一维温度信息、边界条件和热物性重构加热炉内钢坯三维温度场，并在多种炉况的数值实验中验证实时性与局部异常捕获能力。",
+      "evidence": "abstract",
+      "summary": "论文面向步进式加热炉中钢坯内部温度难以直接测量的问题，提出改进物理信息神经网络，在数据驱动模型中显式加入瞬态热传导约束，以较低计算成本实时重构三维温度场。摘要报告该模型能从有限的一维温度信息恢复三维分布，并识别水冷梁造成的滑轨印局部低温异常。",
+      "findings": [
+        "摘要报告在多种炉况数值实验中，三维温度场重构平均绝对误差为0.85 ℃，单次预测耗时0.086 s。",
+        "模型可捕获滑轨印造成的局部温度异常，摘要报告不同工况下相关误差约为1.34 ℃。",
+        "方法以离散热传导方程约束网络训练，旨在兼顾纯数据模型的速度与传统数值方法的物理一致性。"
+      ],
+      "relevance": "对热处理炉温度均匀性和数字孪生研究的直接启发是把物理约束的三维温度场重构器作为在线状态估计层，再向均匀性评价、炉温设定优化或MPC/RL控制器提供不可直接测量的内部温度状态。",
+      "limitations": "本轮核验出版社摘要、题录和公开章节摘录，未阅读全文。摘要的主要性能来自多炉况数值实验；基础数值模型虽提及黑箱实验验证，但尚不能视为生产现场长期在线闭环验证。",
+      "access": "出版社摘要与部分章节可读；未全文核验",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0735193326016751",
+      "verifiedAt": "2026-12-09T08:02:18+08:00"
+    },
+    {
       "id": "10.1016/j.jclepro.2026.148923",
       "doi": "10.1016/j.jclepro.2026.148923",
       "title": "Digital-twin driven thermo-mechanical coupled modeling for temperature-prediction in reheating furnaces",
@@ -1363,6 +1415,34 @@
   ],
   "briefings": [
     {
+      "id": "briefing-2026-12-09",
+      "date": "2026-12-09",
+      "title": "热研雷达晨报 · 2026年12月9日",
+      "overview": "本轮近14天及昨日增量中未发现满足日期核验、相关性与DOI去重条件的当天新论文；补入1篇此前漏检的2026年10月高相关论文，主题为加热炉钢坯三维温度场的物理信息神经网络实时重构。该条按摘要证据写入，不宣称为12月新发表。4条未来卷期候选因首次在线日期不可核实而继续暂缓。",
+      "takeaways": [
+        "高相关补录：改进PINN把瞬态热传导方程的离散约束嵌入网络，可从一维温度信息重构加热炉钢坯三维温度场。",
+        "摘要报告数值实验中的MAE为0.85 ℃、预测耗时0.086 s，并能捕获滑轨印局部温度异常；这些指标尚不能等同于生产现场长期在线精度。",
+        "研究启发：可将物理约束温度场重构器作为数字孪生的状态估计层，再把三维温差、最大梯度和滑轨印风险输入MPC或强化学习控制器。",
+        "模型验证应增加跨钢种、装炉温度、节拍和炉况漂移测试，并以真实测温或黑箱试验作独立时间外推验证。",
+        "近14天覆盖源无其他可核实新增；3条Fuel煤锅炉候选及1条真空热处理设备数字孪生候选均因未来卷期在线日期不明而暂缓。"
+      ],
+      "paperIds": [
+        "10.1016/j.icheatmasstransfer.2026.112154",
+        "10.1016/j.icheatmasstransfer.2026.112878",
+        "10.1016/j.jclepro.2026.148923"
+      ],
+      "sourcesChecked": [
+        "站内研究偏好、更新说明2026-12-02.1与现有30条DOI清单",
+        "Crossref 2026-12-08至2026-12-09索引增量及近14天公开记录",
+        "Elsevier/ScienceDirect原始文章页、Crossref DOI元数据与出版社摘要",
+        "偏好期刊及煤锅炉、强化学习、NOₓ、炉温均匀性、数字孪生主题检索",
+        "作者机构公开论文列表与公开章节摘录"
+      ],
+      "sourcesFailed": [
+        "Fuel候选10.1016/j.fuel.2026.141911、10.1016/j.fuel.2026.141929、10.1016/j.fuel.2026.142534及Reliability Engineering & System Safety候选10.1016/j.ress.2026.113624均为未来卷期，Crossref无published-online字段，首次在线日期无法核实，暂缓写入。"
+      ]
+    },
+    {
       "id": "briefing-2026-12-08",
       "date": "2026-12-08",
       "title": "热研雷达晨报 · 2026年12月8日",
@@ -1645,10 +1725,10 @@
     "timezone": "Asia/Shanghai"
   },
   "lastRun": {
-    "startedAt": "2026-12-08T07:58:32+08:00",
-    "completedAt": "2026-12-08T08:02:00+08:00",
+    "startedAt": "2026-12-09T07:59:52+08:00",
+    "completedAt": "2026-12-09T08:03:00+08:00",
     "status": "partial",
     "message": "源站最近一次整理有部分来源未完成，详情见晨报。"
   },
-  "lastUpdated": "2026-12-08T00:02:25.271Z"
+  "lastUpdated": "2026-12-09T00:03:29.606Z"
 }
