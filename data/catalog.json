@@ -330,6 +330,53 @@
       "verifiedAt": "2026-12-06T08:04:46+08:00"
     },
     {
+      "id": "10.3390/pr14223658",
+      "doi": "10.3390/pr14223658",
+      "title": "Quantification of Regional Thermal Responses and Zone-Wise Radiant-Tube Power Redistribution in an Industrial Continuous Annealing Furnace",
+      "titleZh": "工业连续退火炉区域热响应量化与分区辐射管功率再分配",
+      "journal": "Processes",
+      "publishedDate": "2026-11-12",
+      "dateType": "出版社发布日期",
+      "authors": [
+        {
+          "name": "Jiamin Sun"
+        },
+        {
+          "name": "Quan Wang"
+        },
+        {
+          "name": "Hongbin Wang"
+        },
+        {
+          "name": "Chenyu Ge"
+        },
+        {
+          "name": "Xianxu Zhang"
+        }
+      ],
+      "topics": [
+        "连续退火炉",
+        "温度均匀性",
+        "辐射管",
+        "分区功率优化",
+        "三维传热",
+        "节能"
+      ],
+      "method": "按工业连续退火炉既有P1–P8控制区建立三维传热模型，以实测带钢出口温度评估基线；随后分别将P2–P6每根辐射管功率降低10 kW，量化各区对出口温度的整体响应，并在出口温降不超过2 ℃的数值约束下筛选分区功率组合。",
+      "evidence": "fulltext",
+      "summary": "论文把大量辐射管的高维调节问题映射回现场已有控制分区，用单区扰动量化不同轴向区域对最终带钢温度的影响，再在温度约束与燃料消耗之间选择功率配置。价值在于提供了可直接对接现有分区控制结构的温场敏感度基线，但结论主要针对一个基准工况。",
+      "findings": [
+        "基线模型预测出口温度806.52 ℃，实测为801 ℃，相对偏差0.69%。",
+        "P2–P6每根辐射管各降10 kW时，出口温度分别下降6.56、4.60、3.74、3.73和1.80 ℃，表明上游至中游分区的整体热响应差异明显。",
+        "在所研究候选组合与固定59%总转换效率假设下，选定方案的模拟出口温度为804.55 ℃，相对历史基线的估算节气率为1.17%。"
+      ],
+      "relevance": "对热处理炉温度均匀性与数字孪生研究的启发是：可将“分区扰动—产品出口温度响应”作为低维可解释控制接口，并进一步扩展为多测点温差、冷热点位置和产品热历史约束，而非只约束单一出口温度。",
+      "limitations": "已核验开放全文。模型只用一个基准工况的出口温度作现场对照，分区响应随带钢规格、运行速度、目标温度和炉况变化可能改变；1.17%为模型与固定转换效率假设下的情景估算，不是现场实测节气量，也未直接验证全炉温度均匀性改善。",
+      "access": "开放获取全文，已阅读全文核验",
+      "sourceUrl": "https://www.mdpi.com/2227-9717/14/22/3658",
+      "verifiedAt": "2026-12-10T08:07:59+08:00"
+    },
+    {
       "id": "10.1016/j.jclepro.2026.149819",
       "doi": "10.1016/j.jclepro.2026.149819",
       "title": "Interpretable prediction of boiler NOx under load-ramping conditions using an attention-based spatio-temporal graph convolutional network",
@@ -627,6 +674,53 @@
       "verifiedAt": "2026-12-02T08:07:27+08:00"
     },
     {
+      "id": "10.3384/ecp223217",
+      "doi": "10.3384/ecp223217",
+      "title": "A Modelica-FMI digital twin for reinforcement learning-based NOx emission control of boilers under deep peak shaving",
+      "titleZh": "面向深度调峰锅炉强化学习NOₓ控制的Modelica-FMI数字孪生",
+      "journal": "Proceedings of the Asian Modelica & FMI Conference 2026",
+      "publishedDate": "2026-10-20",
+      "dateType": "会议论文集发布日期",
+      "authors": [
+        {
+          "name": "Qing Duan"
+        },
+        {
+          "name": "Shengshan Bi"
+        },
+        {
+          "name": "Xuyao Tang"
+        },
+        {
+          "name": "Dongyang Zhou"
+        },
+        {
+          "name": "Aiguo Xu"
+        }
+      ],
+      "topics": [
+        "煤锅炉",
+        "Modelica/FMI",
+        "数字孪生",
+        "Recurrent PPO",
+        "NOₓ控制",
+        "深度调峰"
+      ],
+      "method": "构建600 MW煤粉锅炉四层数字孪生：CFD-PINN降阶燃烧模型、Modelica汽水侧动态模型、DCS驱动的自适应偏差校正层和Recurrent PPO智能体；通过FMI 2.0联合仿真FMU连接强化学习，并将策略作为既有前馈/主回路上的残差偏置控制器，在300–600 MW七类场景中与人工整定及增益调度PID基线比较。",
+      "evidence": "fulltext",
+      "summary": "全文展示了一条偏工程化的低风险RL落地路线：保留电厂现有主控制架构，仅由策略对煤量、风量和OFA等计划量施加有限残差修正；锅炉模型封装为标准FMU，使物理模型、DCS校正与策略训练相互解耦，并提供策略失效时回退到原控制方案的结构。",
+      "findings": [
+        "全文报告，在四个动态工况中，相比人工整定和增益调度PID，Recurrent PPO使95百分位NOₓ降低19%–23%，排放波动降低32.7%–43.2%。",
+        "策略以残差偏置方式叠加在原有前馈方案上，不替换主汽温、主汽压等安全关键主回路；零策略可恢复原有运行逻辑。",
+        "数字孪生使用DCS残差与自适应遗忘递推最小二乘校正结渣、漏风和煤质变化等未建模漂移，并以1秒通信步长封装为FMI 2.0联合仿真单元。"
+      ],
+      "relevance": "对煤锅炉强化学习控制的启发是采用“残差策略 + 安全主回路 + 可替换FMU孪生”的渐进式部署路径，并把高分位NOₓ峰值与波动幅度作为调峰工况的关键评价指标，而不只看平均排放。",
+      "limitations": "已核验10页开放全文，但验证仍基于数字孪生中的七类仿真场景，尚不能替代真实机组长期闭环试验；CFD-PINN降阶模型、DCS校正和策略对跨厂迁移、传感器故障及极端分布外工况的表现仍需进一步验证。",
+      "access": "开放获取全文，已阅读全文核验",
+      "sourceUrl": "https://www.ecp.ep.liu.se/index.php/modelica/article/view/1681",
+      "verifiedAt": "2026-12-10T08:07:59+08:00"
+    },
+    {
       "id": "10.1016/j.icheatmasstransfer.2026.112154",
       "doi": "10.1016/j.icheatmasstransfer.2026.112154",
       "title": "An improved physics-informed neural network for the real-time reconstruction of three-dimensional temperature field of steel billets in reheating furnaces",
@@ -721,6 +815,62 @@
       "access": "摘要及部分章节可读",
       "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0959652626014642",
       "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "10.1016/j.applthermaleng.2026.131921",
+      "doi": "10.1016/j.applthermaleng.2026.131921",
+      "title": "Physics-guided stage-wise combustion digital twin and reliability-enhanced MORE for safe boiler combustion optimization",
+      "titleZh": "物理引导的分阶段燃烧数字孪生与可靠性增强MORE：面向安全锅炉燃烧优化",
+      "journal": "Applied Thermal Engineering",
+      "publishedDate": "2026-08",
+      "dateType": "出版社卷期月份",
+      "authors": [
+        {
+          "name": "Yong-Feng Ren"
+        },
+        {
+          "name": "Hua-Jian Zhou"
+        },
+        {
+          "name": "Ming-Yu Chen"
+        },
+        {
+          "name": "Jing-Bo Zhou"
+        },
+        {
+          "name": "Shun Wang"
+        },
+        {
+          "name": "Dong-Fang Yang"
+        },
+        {
+          "name": "De-Li Zeng"
+        },
+        {
+          "name": "Chen-Yang Zhu"
+        }
+      ],
+      "topics": [
+        "煤锅炉",
+        "燃烧数字孪生",
+        "离线强化学习",
+        "NOₓ控制",
+        "安全约束",
+        "深度调峰"
+      ],
+      "method": "以600 MW煤粉锅炉的50,091条、10分钟分辨率历史数据构建三阶段级联Seq2Seq数字孪生，分别描述燃料准备、炉膛燃烧与排放、汽水响应；在MORE离线优化框架中，以局部模型敏感度和行为数据密度筛选及加权数字孪生多步滚动样本，并采用受约束Actor-Critic学习监督层策略。",
+      "evidence": "abstract",
+      "summary": "论文把煤锅炉变负荷燃烧优化建模为带安全约束的离线序列决策问题。核心不是单纯提高一步预测精度，而是按物理过程拆分数字孪生，并在把孪生滚动轨迹用于离线强化学习前评估其可靠性，从而降低模型误差累积与分布外策略风险。",
+      "findings": [
+        "出版社摘要报告，分阶段数字孪生相对强序列建模基线将H1–H6平均RMSE降低17.88%。",
+        "基于敏感度与数据密度的可靠性筛选使24步累计滚动误差降低88.44%。",
+        "相对行为策略，优化策略的平均NOₓ和CO分别降低4.75 mg/m³和21.96 mg/m³，NPHR折算净效率提高0.1131个百分点；高响应窗口中提高0.3641个百分点。"
+      ],
+      "relevance": "对强化学习燃烧优化的直接启发是：数字孪生应按燃料—燃烧排放—汽水系统的时滞传播组织状态，并把孪生轨迹的局部敏感性、数据支持密度和约束违例风险纳入离线策略训练，而不是把所有生成样本等价使用。",
+      "limitations": "本轮核验出版社摘要与公开章节片段，未阅读全文。论文报告的是历史数据驱动的离线验证和策略仿真收益，不能据此认定已在真实机组闭环部署；跨机组、跨煤种和长期炉况漂移下的稳健性仍需独立现场验证。",
+      "access": "出版社摘要及公开章节片段可读；未全文核验",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S1359431126022295",
+      "verifiedAt": "2026-12-10T08:07:59+08:00"
     },
     {
       "id": "10.1007/s10845-026-02933-0",
@@ -1415,6 +1565,36 @@
   ],
   "briefings": [
     {
+      "id": "briefing-2026-12-10",
+      "date": "2026-12-10",
+      "title": "热研雷达晨报 · 2026年12月10日",
+      "overview": "本轮复查近14天公开记录及上次检查以来的增量，未发现满足日期核验、相关性与DOI去重条件的当天新论文；补入3篇此前漏检的高相关研究，分别覆盖煤锅炉物理引导离线强化学习、Modelica/FMI数字孪生的Recurrent PPO NOₓ控制，以及连续退火炉分区热响应与功率再分配。它们均明确标为历史补录，不宣称为12月10日新发表。",
+      "takeaways": [
+        "值得优先读：Applied Thermal Engineering论文把煤粉锅炉数字孪生按燃料准备、燃烧排放、汽水响应分为三段，并在离线MORE训练前用模型敏感度与数据密度过滤多步滚动样本；本条仅按摘要解读。",
+        "全文核验的Modelica/FMI会议论文采用残差Recurrent PPO，不替换安全关键主回路；在孪生场景中报告95百分位NOₓ降低19%–23%、波动降低32.7%–43.2%，但尚非真实机组长期闭环结果。",
+        "全文核验的连续退火炉研究显示，P2–P6相同单管降功率动作导致的出口温降差异显著；研究启发是把分区热响应扩展为多测点温差与冷热点约束，为炉温均匀性控制提供可解释低维接口。",
+        "跨两类设备的共同方法线索是：先构建带物理结构与现场校正的数字孪生，再让优化或强化学习只在数据支持充分、约束可验证的局部区域行动。",
+        "近14天覆盖源无其他可核实新增；3条Fuel煤锅炉候选及1条真空热处理设备数字孪生候选仍因未来卷期首次在线日期不可核实而暂缓。"
+      ],
+      "paperIds": [
+        "10.1016/j.applthermaleng.2026.131921",
+        "10.3384/ecp223217",
+        "10.3390/pr14223658",
+        "10.1016/j.jprocont.2026.103888",
+        "10.1016/j.energy.2026.141140"
+      ],
+      "sourcesChecked": [
+        "站内研究偏好、更新说明2026-12-02.1、现有31条DOI清单与历史晨报",
+        "上次检查以来的公开索引增量与2026-11-26至2026-12-10近14天主题复查",
+        "Elsevier/ScienceDirect出版社文章页、开放会议论文集全文、MDPI开放全文与DOI元数据",
+        "偏好期刊及煤锅炉、强化学习、NOₓ、热处理炉温度均匀性、数字孪生主题检索"
+      ],
+      "sourcesFailed": [
+        "Fuel候选10.1016/j.fuel.2026.141911、10.1016/j.fuel.2026.141929、10.1016/j.fuel.2026.142534及Reliability Engineering & System Safety候选10.1016/j.ress.2026.113624仍为未来卷期，公开元数据无可核实首次在线日期，暂缓写入。",
+        "Applied Thermal Engineering补录论文的出版社全文受访问限制，本轮仅依据出版社摘要与公开章节片段解读，未标为全文核验。"
+      ]
+    },
+    {
       "id": "briefing-2026-12-09",
       "date": "2026-12-09",
       "title": "热研雷达晨报 · 2026年12月9日",
@@ -1725,10 +1905,10 @@
     "timezone": "Asia/Shanghai"
   },
   "lastRun": {
-    "startedAt": "2026-12-09T07:59:52+08:00",
-    "completedAt": "2026-12-09T08:03:00+08:00",
+    "startedAt": "2026-12-10T08:04:21+08:00",
+    "completedAt": "2026-12-10T08:10:00+08:00",
     "status": "partial",
     "message": "源站最近一次整理有部分来源未完成，详情见晨报。"
   },
-  "lastUpdated": "2026-12-09T00:03:29.606Z"
+  "lastUpdated": "2026-12-10T00:10:20.780Z"
 }
