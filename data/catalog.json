@@ -84,6 +84,69 @@
       "verifiedAt": "2026-12-02T08:07:27+08:00"
     },
     {
+      "id": "10.1016/j.applthermaleng.2026.133900",
+      "doi": "10.1016/j.applthermaleng.2026.133900",
+      "title": "From data-driven surrogate modeling to physics-based assessment: An adaptive deep reinforcement learning agent for multi-objective combustion optimization of coal-fired boilers",
+      "titleZh": "从数据驱动代理建模到物理评估：面向煤锅炉多目标燃烧优化的自适应深度强化学习智能体",
+      "journal": "Applied Thermal Engineering",
+      "publishedDate": "2026-12",
+      "dateType": "Crossref卷期月份",
+      "authors": [
+        {
+          "name": "Shaofan Li"
+        },
+        {
+          "name": "Delin Tao"
+        },
+        {
+          "name": "Hang Zhu",
+          "orcid": "https://orcid.org/0009-0003-8587-5833"
+        },
+        {
+          "name": "Hang Zhang"
+        },
+        {
+          "name": "Yongbo Yin"
+        },
+        {
+          "name": "Jia Gao"
+        },
+        {
+          "name": "Fan Zhang"
+        },
+        {
+          "name": "Kai Wang"
+        },
+        {
+          "name": "Fengshan Liu"
+        },
+        {
+          "name": "Zhi Wang"
+        }
+      ],
+      "topics": [
+        "煤锅炉",
+        "Adaptive-SAC",
+        "多目标燃烧优化",
+        "NOₓ控制",
+        "过热汽温约束",
+        "CFD物理场评估"
+      ],
+      "method": "以330 MW四角切圆煤粉锅炉为对象，用GRU-SCN建立过热蒸汽温度、NOₓ排放和热效率的多输出动态代理环境，以Adaptive-SAC在多重运行约束下搜索燃烧控制动作，再将优化动作映射为CFD入口条件，对炉内流动、温度和NOₓ物理场进行补充评估。",
+      "evidence": "abstract",
+      "summary": "研究试图弥补强化学习燃烧优化只在黑箱代理模型中评估的不足：策略先在动态代理环境中协调汽温、NOₓ与效率，再通过CFD检查优化后的配风是否仍保持合理流场与温度分布。该框架强调把控制层指标与炉内物理场变化连接起来，但现有证据仍属于历史数据、代理模型和CFD联合验证。",
+      "findings": [
+        "摘要报告GRU-SCN对过热汽温、NOₓ和热效率三个目标的R²均超过0.96。",
+        "在满足过热汽温安全约束时，Adaptive-SAC的严格总体优化成功率为62.02%，软协调成功率为64.68%。",
+        "CFD评估显示，优化配风保持四角切圆流动结构，改善炉膛温度均匀性，并缩小高NOₓ浓度区域。"
+      ],
+      "relevance": "对煤锅炉强化学习研究的直接启发是增加“策略动作到CFD物理场”的复核层，避免只用热效率和出口NOₓ等标量奖励判断策略可信度；汽温安全边界和炉内温度均匀性可共同作为部署前的物理筛查指标。",
+      "limitations": "本轮核验Crossref DOI元数据及公开摘要，未阅读全文。摘要未证明策略已在真实机组闭环运行；62.02%的严格优化成功率也表明仍有相当比例工况未同时满足全部优化判据。代理模型与CFD结果不能替代跨煤种、跨负荷和长期炉况漂移下的现场验证。",
+      "access": "公开摘要可读；未全文核验",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S1359431126042092",
+      "verifiedAt": "2026-12-11T07:59:43+08:00"
+    },
+    {
       "id": "10.1016/j.cnt.2026.100025",
       "doi": "10.1016/j.cnt.2026.100025",
       "title": "Experimental study on NOx formation and combustion characteristics of lean coal in the dense-phase zone of a circulating fluidized bed boiler",
@@ -1112,6 +1175,43 @@
       "verifiedAt": "2026-12-02"
     },
     {
+      "id": "10.1109/tase.2026.3762209",
+      "doi": "10.1109/tase.2026.3762209",
+      "title": "An improved iterative learning strip annealing temperature control for continuous annealing furnace with uncertainty compensated",
+      "titleZh": "不确定性补偿的连续退火炉带钢退火温度改进迭代学习控制",
+      "journal": "IEEE Transactions on Automation Science and Engineering",
+      "publishedDate": "2026",
+      "dateType": "Crossref登记记录仅提供年份",
+      "authors": [
+        {
+          "name": "Hongfei Ding",
+          "orcid": "https://orcid.org/0000-0002-2032-0146"
+        },
+        {
+          "name": "Juntao Fei",
+          "orcid": "https://orcid.org/0000-0001-7954-2125"
+        },
+        {
+          "name": "Guoping Shi"
+        }
+      ],
+      "topics": [
+        "连续退火炉",
+        "带钢温度控制",
+        "迭代学习控制",
+        "不确定性补偿"
+      ],
+      "method": "",
+      "evidence": "metadata",
+      "summary": "",
+      "findings": [],
+      "relevance": "仅依据题名可判断其与连续退火炉带钢温度控制高度相关，可能为重复批次运行中的学习控制和模型不确定性补偿提供参考；在摘要或全文可读前，不对算法结构、温控精度或工程效果作推断。",
+      "limitations": "本轮仅核实IEEE/Crossref题名、作者、来源、DOI和年份；IEEE原始文章页暂不可读，Crossref未提供摘要、具体在线日期或卷期页码，因此不能解读方法与结果，也不将登记时间当作出版日期。",
+      "access": "仅题录；原始文章页暂不可读",
+      "sourceUrl": "https://ieeexplore.ieee.org/document/11840680/",
+      "verifiedAt": "2026-12-11T07:59:43+08:00"
+    },
+    {
       "id": "10.1109/tii.2026.3722566",
       "doi": "10.1109/tii.2026.3722566",
       "title": "Flexible AI-Reduced-Order Digital Twin Modeling for Industrial Furnace Combustion Fields",
@@ -1565,6 +1665,38 @@
   ],
   "briefings": [
     {
+      "id": "briefing-2026-12-11",
+      "date": "2026-12-11",
+      "title": "热研雷达晨报 · 2026年12月11日",
+      "overview": "本轮按站内偏好复查上次检查以来的索引增量，并覆盖2026年11月27日至12月11日公开记录。新增2条去重记录：1篇Applied Thermal Engineering煤锅炉Adaptive-SAC多目标燃烧优化论文按摘要解读；1篇IEEE TASE连续退火炉带钢温度控制论文因原始页不可读，仅按题录保存。另有4条未来卷期候选缺首次在线日期，继续暂缓。",
+      "takeaways": [
+        "值得优先读：煤锅炉研究把GRU-SCN动态代理、Adaptive-SAC和CFD物理场评估串联起来，在汽温安全约束下同时考察NOₓ与热效率，补足纯黑箱策略缺少炉内物理解释的问题。",
+        "摘要报告三个代理预测目标R²均超过0.96，但严格总体优化成功率为62.02%；工程上应关注未成功工况的分布、约束触发原因和策略回退机制，而不能只展示平均收益。",
+        "研究启发：强化学习策略部署前可增加CFD或快速降阶物理场筛查，检查高NOₓ区域、局部高温、温度均匀性及切圆流动结构是否恶化。",
+        "IEEE TASE新题录聚焦连续退火炉带钢温度的改进迭代学习与不确定性补偿；因无可读摘要或全文，本轮不推断控制精度、稳定性和现场验证程度。",
+        "未来卷期候选继续执行日期门槛：3条Fuel煤锅炉研究和1条真空热处理数字孪生研究虽高度相关，但首次在线日期不可核实，暂不作为当日新增。"
+      ],
+      "paperIds": [
+        "10.1016/j.applthermaleng.2026.133900",
+        "10.1109/tase.2026.3762209",
+        "10.1016/j.applthermaleng.2026.131921",
+        "10.3384/ecp223217",
+        "10.3390/pr14223658"
+      ],
+      "sourcesChecked": [
+        "站内研究偏好、更新说明2026-12-02.1、现有34条DOI清单和历史晨报",
+        "Crossref 2026-12-10至2026-12-11索引增量及2026-11-27至2026-12-11近14天主题复查",
+        "Applied Thermal Engineering/Elsevier文章标识、公开摘要与Crossref DOI元数据",
+        "IEEE TASE/Crossref题录及IEEE原始文章链接",
+        "偏好期刊及煤锅炉、强化学习、NOₓ、热处理炉温度均匀性、数字孪生主题检索"
+      ],
+      "sourcesFailed": [
+        "IEEE TASE DOI 10.1109/tase.2026.3762209的原始文章页暂不可读，且Crossref无摘要和具体在线日期；已按metadata证据保存，不解读结果。",
+        "Applied Thermal Engineering DOI 10.1016/j.applthermaleng.2026.133900全文受访问限制，本轮仅完成摘要级核验。",
+        "Fuel候选10.1016/j.fuel.2026.141911、10.1016/j.fuel.2026.141929、10.1016/j.fuel.2026.142534及Reliability Engineering & System Safety候选10.1016/j.ress.2026.113624仍为未来卷期，Crossref无published-online字段，首次在线日期无法核实，继续暂缓。"
+      ]
+    },
+    {
       "id": "briefing-2026-12-10",
       "date": "2026-12-10",
       "title": "热研雷达晨报 · 2026年12月10日",
@@ -1905,10 +2037,10 @@
     "timezone": "Asia/Shanghai"
   },
   "lastRun": {
-    "startedAt": "2026-12-10T08:04:21+08:00",
-    "completedAt": "2026-12-10T08:10:00+08:00",
+    "startedAt": "2026-12-11T07:55:13+08:00",
+    "completedAt": "2026-12-11T08:01:04+08:00",
     "status": "partial",
     "message": "源站最近一次整理有部分来源未完成，详情见晨报。"
   },
-  "lastUpdated": "2026-12-10T00:10:20.780Z"
+  "lastUpdated": "2026-12-11T00:01:22.196Z"
 }
