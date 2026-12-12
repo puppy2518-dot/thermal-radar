@@ -198,6 +198,52 @@
       "verifiedAt": "2026-12-06T08:04:46+08:00"
     },
     {
+      "id": "10.1016/j.energy.2026.143500",
+      "doi": "10.1016/j.energy.2026.143500",
+      "title": "Coupled combustion-thermohydraulic analysis of waterwall heat transfer and hotspot migration in a 660 MW coal-fired boiler under wide-load operation",
+      "titleZh": "660 MW煤锅炉宽负荷运行下水冷壁传热与热点迁移的燃烧—热工水力耦合分析",
+      "journal": "Energy",
+      "publishedDate": "2026-12",
+      "dateType": "Crossref卷期月份",
+      "authors": [
+        {
+          "name": "Zipeng Zheng",
+          "orcid": "https://orcid.org/0009-0005-6214-061X"
+        },
+        {
+          "name": "Kaifang Guan"
+        },
+        {
+          "name": "Wenbo Gu",
+          "orcid": "https://orcid.org/0000-0003-4175-1110"
+        },
+        {
+          "name": "Chao Ma",
+          "orcid": "https://orcid.org/0000-0001-6980-5833"
+        },
+        {
+          "name": "Zhiwei Hua"
+        }
+      ],
+      "topics": [
+        "煤锅炉",
+        "宽负荷运行",
+        "水冷壁",
+        "燃烧—热工水力耦合",
+        "热点迁移",
+        "热安全"
+      ],
+      "method": "",
+      "evidence": "metadata",
+      "summary": "",
+      "findings": [],
+      "relevance": "仅依据题名可判断，该研究与煤锅炉宽负荷运行中的局部热安全高度相关，可能为强化学习或燃烧优化增加水冷壁热点位置、峰值壁温和迁移速率等空间约束提供依据；在摘要或全文可读前，不对耦合模型、验证精度或热点规律作推断。",
+      "limitations": "本轮仅核实Crossref题名、作者、期刊、DOI、卷期月份与Elsevier文章标识；出版社原始页尚未被公开检索源读取，且无可读摘要或全文，因此不解读方法和结论。",
+      "access": "仅题录；原始文章页暂不可读",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0360544226036091",
+      "verifiedAt": "2026-12-12T07:58:20+08:00"
+    },
+    {
       "id": "10.1016/j.rineng.2026.112072",
       "doi": "10.1016/j.rineng.2026.112072",
       "title": "Numerical and techno-economic analysis of NH3 co-firing in a pulverized coal boiler",
@@ -784,6 +830,50 @@
       "verifiedAt": "2026-12-10T08:07:59+08:00"
     },
     {
+      "id": "10.1021/acsomega.6c09413",
+      "doi": "10.1021/acsomega.6c09413",
+      "title": "Machine Learning-Based NOx Prediction and Combustion Optimization for a Coal-Fired Boiler: The Role of Feature Engineering",
+      "titleZh": "基于机器学习的煤锅炉NOₓ预测与燃烧优化：特征工程的作用",
+      "journal": "ACS Omega",
+      "publishedDate": "2026-10-05",
+      "dateType": "出版社首次在线日期",
+      "authors": [
+        {
+          "name": "Peixuan Li"
+        },
+        {
+          "name": "Dining Ma"
+        },
+        {
+          "name": "Shicong Jiang"
+        },
+        {
+          "name": "Ruiqi Zhou"
+        }
+      ],
+      "topics": [
+        "煤锅炉",
+        "NOₓ软测量",
+        "特征工程",
+        "模型对比",
+        "可解释机器学习",
+        "燃烧优化"
+      ],
+      "method": "使用660 MW四角切圆煤粉锅炉连续7天、1分钟分辨率的10,000个样本，将27个运行变量的当前值及1至4阶滞后项与4个NOₓ自回归滞后项组成139维特征；在时间序列验证下比较SVM、LSTM、Transformer、TCN、BiLSTM、XGBoost、随机森林和MLP，并用置换重要性、SHAP及消融实验解释变量作用，随后以差分进化和NSGA-II进行单目标及NOₓ—效率多目标优化。",
+      "evidence": "fulltext",
+      "summary": "全文重新检验了“深度时序模型必然优于传统机器学习”的常见假设。对这组规模约一万、时间跨度仅七天的工业数据，显式加入物理上有意义的滞后特征后，SVM明显优于多种深度网络；结果提示模型架构比较必须控制特征信息量，并把时间外推、统计显著性和消融实验纳入评价。",
+      "findings": [
+        "SVM在固定测试集上达到RMSE 10.124 mg/Nm³、R² 0.934，优于原LSTM、XGBoost、随机森林和MLP；以原始20步序列公平训练的最佳深度模型R²为0.779。",
+        "删除全部滞后特征时RMSE增加200.8%，删除NOₓ自回归项时增加240.2%；当前O₂是SHAP和置换重要性中最主要的预测变量。",
+        "基于SVM代理的差分进化在600 MW工况下给出21.16%的模型预测NOₓ降幅；多目标结果对煤低位热值及伪效率标定假设敏感，不能视为现场实测收益。"
+      ],
+      "relevance": "对锅炉燃烧优化的启发是先用时滞分析和消融实验建立强传统基线，再评估深度学习或强化学习是否真正增加价值；O₂和NOₓ滞后项可作为状态设计起点，但优化器输出仍应经过物理约束、分布外检测及现场安全审查。",
+      "limitations": "已核验开放全文。数据仅覆盖单台锅炉连续7天，无法充分代表煤质、季节、结渣积灰、传感器漂移和深度调峰状态变化；优化收益来自数据驱动代理模型，效率模型依赖假设煤热值、煤流标定和伪标签裁剪，不是现场闭环实测。",
+      "access": "开放获取全文，已阅读全文核验",
+      "sourceUrl": "https://pubs.acs.org/doi/10.1021/acsomega.6c09413",
+      "verifiedAt": "2026-12-12T07:58:20+08:00"
+    },
+    {
       "id": "10.1016/j.icheatmasstransfer.2026.112154",
       "doi": "10.1016/j.icheatmasstransfer.2026.112154",
       "title": "An improved physics-informed neural network for the real-time reconstruction of three-dimensional temperature field of steel billets in reheating furnaces",
@@ -834,6 +924,50 @@
       "access": "出版社摘要与部分章节可读；未全文核验",
       "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0735193326016751",
       "verifiedAt": "2026-12-09T08:02:18+08:00"
+    },
+    {
+      "id": "10.1016/j.energy.2026.141578",
+      "doi": "10.1016/j.energy.2026.141578",
+      "title": "Long-horizon prediction of NOx emissions and boiler performance for operational optimization using a guided rollout hybrid forecasting network",
+      "titleZh": "基于引导式滚动混合预测网络的NOₓ排放与锅炉性能长时域预测及运行优化",
+      "journal": "Energy",
+      "publishedDate": "2026-09-30",
+      "dateType": "出版社卷期日期",
+      "authors": [
+        {
+          "name": "Yunha Koo"
+        },
+        {
+          "name": "Hyunbin Jo"
+        },
+        {
+          "name": "Arong Jang"
+        },
+        {
+          "name": "Changkook Ryu"
+        }
+      ],
+      "topics": [
+        "煤锅炉",
+        "NOₓ预测",
+        "长时域滚动预测",
+        "GRU-Transformer",
+        "运行优化",
+        "时滞"
+      ],
+      "method": "使用500 MWe煤锅炉69天、1分钟分辨率的84,360个样本，构建由全预测时域引导模型和自回归滚动模型组成的GRHFNet；根据互相关时延分析采用30分钟输入序列和20分钟预测时域，最终选用GRU-Transformer结构，并与灰狼优化算法耦合搜索运行变量。",
+      "evidence": "abstract",
+      "summary": "研究针对煤锅炉控制动作存在长时滞、单步模型滚动后误差易累积的问题，引入一条覆盖整个预测时域的引导轨迹来约束自回归预测。模型同时预测出口NOₓ、O₂和烟气温度，再以预测结果支持运行参数优化；其价值主要在于提供了面向控制时域的动态预测器，而不是只做当前时刻软测量。",
+      "findings": [
+        "摘要报告，在20分钟预测时域内，NOₓ、O₂和锅炉出口烟温的平均R²分别为0.945、0.946和0.993。",
+        "输入长度和预测时域分别通过互相关时延分析设为30分钟和20分钟，以覆盖控制动作引起的延迟响应。",
+        "GRHFNet与灰狼优化结合后可在保持锅炉性能的同时降低NOₓ，但摘要未披露可独立核实的具体降幅。"
+      ],
+      "relevance": "可将长时域NOₓ、O₂和出口烟温预测器作为MPC或强化学习的环境模型，并把多步滚动误差、时延覆盖和性能保持条件纳入策略评价；对比离线RL时，应重点检查预测误差随时域增长的累积，而非只报告一步精度。",
+      "limitations": "本轮核验出版社摘要与Crossref题录，未阅读全文。摘要未给出NOₓ优化的具体幅度，也未证明已进行真实机组闭环控制；数据来自单台500 MWe锅炉，跨煤种、跨季节和长期炉况漂移的泛化仍需验证。",
+      "access": "出版社摘要可读；未全文核验",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0360544226016853",
+      "verifiedAt": "2026-12-12T07:58:20+08:00"
     },
     {
       "id": "10.1016/j.jclepro.2026.148923",
@@ -1665,6 +1799,38 @@
   ],
   "briefings": [
     {
+      "id": "briefing-2026-12-12",
+      "date": "2026-12-12",
+      "title": "热研雷达晨报 · 2026年12月12日",
+      "overview": "本轮复查上次检查以来的索引增量，并覆盖2026年11月29日至12月12日近14天公开记录。新增3条去重记录：1篇Energy水冷壁热点迁移论文为本轮新题录，因原始页暂不可读而仅保存元数据；另补入1篇Energy煤锅炉NOₓ长时域预测论文（摘要核验）和1篇ACS Omega煤锅炉特征工程论文（开放全文核验）。未来卷期候选继续按日期门槛暂缓。",
+      "takeaways": [
+        "新题录值得跟踪：Energy论文直接研究660 MW煤锅炉宽负荷下水冷壁热点迁移，可望为燃烧优化增加空间热安全约束；目前无可读摘要，暂不解读模型与结论。",
+        "长时域预测研究用30分钟历史预测未来20分钟NOₓ、O₂和出口烟温，提示强化学习或MPC环境模型需要显式验证多步滚动误差和锅炉时滞覆盖。",
+        "开放全文对比显示，在约一万条、7天工业数据上，显式滞后特征的SVM优于多种深度时序网络；研究启发是先建立强特征工程基线，再判断深度模型是否带来真实增益。",
+        "O₂当前值和NOₓ自回归滞后项贡献最大，但其重要性来自单台锅炉短时间数据，不能直接迁移为其他机组的固定变量排序。",
+        "模型预测的NOₓ优化幅度不能等同于现场收益；建议将水冷壁壁温、热点迁移、汽温、O₂窗口和分布外风险共同作为优化器或强化学习策略的安全筛查层。"
+      ],
+      "paperIds": [
+        "10.1016/j.energy.2026.143500",
+        "10.1016/j.energy.2026.141578",
+        "10.1021/acsomega.6c09413",
+        "10.1016/j.applthermaleng.2026.133900",
+        "10.1016/j.applthermaleng.2026.131921"
+      ],
+      "sourcesChecked": [
+        "站内研究偏好、更新说明2026-12-02.1、现有36条DOI清单与历史晨报",
+        "Crossref 2026-12-11至2026-12-12索引增量及2026-11-29至2026-12-12近14天主题复查",
+        "Energy/Elsevier文章标识、出版社摘要与Crossref DOI元数据",
+        "ACS Publications开放全文、PubMed Central全文与Crossref题录",
+        "偏好期刊及煤锅炉、强化学习、NOₓ、热处理炉温度均匀性、数字孪生主题检索"
+      ],
+      "sourcesFailed": [
+        "Energy DOI 10.1016/j.energy.2026.143500的出版社原始页暂不可读，且公开索引尚无摘要；已按metadata证据保存，不解读结果。",
+        "Energy DOI 10.1016/j.energy.2026.141578全文受访问限制，本轮仅完成摘要级核验。",
+        "Applied Thermal Engineering候选10.1016/j.applthermaleng.2026.134305及Fuel候选10.1016/j.fuel.2026.141911、10.1016/j.fuel.2026.141929、10.1016/j.fuel.2026.142534、Reliability Engineering & System Safety候选10.1016/j.ress.2026.113624均为未来卷期，公开元数据无可核实首次在线日期，继续暂缓。"
+      ]
+    },
+    {
       "id": "briefing-2026-12-11",
       "date": "2026-12-11",
       "title": "热研雷达晨报 · 2026年12月11日",
@@ -2037,10 +2203,10 @@
     "timezone": "Asia/Shanghai"
   },
   "lastRun": {
-    "startedAt": "2026-12-11T07:55:13+08:00",
-    "completedAt": "2026-12-11T08:01:04+08:00",
+    "startedAt": "2026-12-12T07:56:02+08:00",
+    "completedAt": "2026-12-12T07:59:51+08:00",
     "status": "partial",
     "message": "源站最近一次整理有部分来源未完成，详情见晨报。"
   },
-  "lastUpdated": "2026-12-11T00:01:22.196Z"
+  "lastUpdated": "2026-12-12T00:00:04.214Z"
 }
